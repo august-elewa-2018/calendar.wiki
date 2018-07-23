@@ -62,7 +62,7 @@ ___
 * Building trace blocks  
 * Unit testing  
 * Specs & documentation  
-* Using ChromeDev console  
+* Using [ChromeDev console](https://developers.google.com/web/tools/chrome-devtools/javascript/)  
 
 ### _Exercises_  
 * [snippet studies](https://github.com/elewa-academy/snippet-studies)  
@@ -72,8 +72,9 @@ ___
 
 ### _Resources_    
 * [effective learning](https://github.com/elewa-academy/effective-learning)  
+* [early vs beginner programmers](https://zedshaw.com/2015/06/16/early-vs-beginning-coders/)
 * [example snippet study](https://github.com/elewa-academy/12345-345)  
-* JavaScript:  
+* [JavaScript](https://javascript.info):  
   * [primitives & type casting](https://github.com/elewa-academy/primitive-types)   
   * [expressions](https://github.com/elewa-academy/expressions)   
   * [variables](https://github.com/elewa-academy/variables)  
@@ -83,6 +84,7 @@ ___
   * [parsonizer](https://elewa-academy.github.io/parsons/)  
 * Using JavaScript:  
   * [JS Toolkit](https://github.com/elewa-academy/js-tool-kit/blob/master/learning-environments.md)  
+  * [readable code](https://github.com/elewa-academy/readable-code/)
   * [Code Specs](https://github.com/elewa-academy/code-specs)  
   * [Testing 101](https://github.com/elewa-academy/testing-101)  
   * [Mapping Conditional Checks](https://github.com/elewa-academy/mapping-conditional-checks)  
