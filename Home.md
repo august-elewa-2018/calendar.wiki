@@ -1,1 +1,1 @@
-Welcome to the calendar wiki!
+each week's page contains the learning objectives for that week.  what we cover each day is flexible, it will depend on your interests and your progress.  
