@@ -16,7 +16,12 @@ __Morning:__
 __Afternoon:__
 * computation & programming
 * notional machine -> JS & runtime engines
-* step-through: [primitives & type casting](https://github.com/elewa-academy/primitive-types)
+* JavaScript: primitives & type coercion
+  * [expansions](https://github.com/elewa-academy/expansions)
+  * [snippet studies](https://github.com/elewa-academy/snippet-studies)
+  * [an error](https://github.com/elewa-academy/an-error)
+  * [creating exercises](https://github.com/elewa-academy/creating-exercises)
+
 
 
 ___
