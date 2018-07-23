@@ -20,7 +20,7 @@ ___
   * instructions = _valid JS text file_  
 
 ### _Computer & GitHub Setup_
-  * _GitHub_: index, js-reference, error-log, vocabulary, portfolio
+  * _GitHub_: /index, /js-reference, /error-log, /vocabulary, /portfolio
   * _computer: /notes, vs code, node, chrome, bash
 
 ### _JS Notional Machine_    
@@ -53,6 +53,7 @@ ___
   * args & return values  
   * definition vs execution  
   * lexical scope  
+* Errors: change by js engine
 * Console. log(); assert();  
 
 ### _Programming skillzz_  
