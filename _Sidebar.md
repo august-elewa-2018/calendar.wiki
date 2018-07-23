@@ -2,9 +2,7 @@
   <summary>Click to expand</summary>  
   whatever  
   chaire  
-</details>
-<details>
-  <summary> expnddrr</summar>  
+  <summary> expnddrr</summary>  
   dd  
   reims  
 </details>
