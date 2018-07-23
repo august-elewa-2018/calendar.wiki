@@ -21,7 +21,8 @@ ___
 
 ### _Computer & GitHub Setup_
   * _GitHub_: /index, /js-reference, /error-log, /vocabulary, /portfolio
-  * _computer: /notes, vs code, node, chrome, bash
+  * _computer: /notes, 
+  * [Installations: vs code, node, chrome, bash](https://elewa-academy.github.io/Precourse/5-next-steps/installations.html)
 
 ### _JS Notional Machine_    
 * Tracking type conversions    
@@ -69,7 +70,13 @@ ___
 * [expansions](https://github.com/elewa-academy/expansions)  
 * [creating exercises](https://github.com/elewa-academy/creating-exercises)  
 
-### _Resources_  
-* [primitives & type casting](https://github.com/elewa-academy/primitive-types)  
+### _Resources_    
+* JavaScript:  
+  * [primitives & type casting](https://github.com/elewa-academy/primitive-types)   
+  * [expressions](https://github.com/elewa-academy/expressions)   
+  * [variables](https://github.com/elewa-academy/variables)  
+  * [block scope](https://github.com/elewa-academy/block-scope)  
+  * [lexical scope](https://github.com/elewa-academy/lexical-scope)  
+  * [conditionals](https://github.com/elewa-academy/conditionals)  
 * [computation]()  
 * [JS engines]()  
