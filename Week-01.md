@@ -1,5 +1,3 @@
-# __Week Objectives__  
-
 > programming = data + manipulation  
 
 * [Computing & JavaScript Engines](#computing--javascript-engines)  
