@@ -24,7 +24,7 @@ ___
   * _computer: /notes, 
   * [Installations: vs code, node, chrome, bash](https://elewa-academy.github.io/Precourse/5-next-steps/installations.html)
 
-### _JS Notional Machine_    
+### [_JS Notional Machine_](https://github.com/elewa-academy/js-notional-machine)    
 * Tracking type conversions    
 * Tracking values through execution    
 * "Collapsing" expressions    
@@ -42,7 +42,7 @@ ___
 * All primitive types  
 * Implicit & explicit coercion  
 * Operations: unary, binary, ternary  
-* Variables:   
+* [Variables](https://github.com/elewa-academy/block-scope-let-vs-var):   
   * let, const, var  
   * storing by value  
   * hoisting  
@@ -71,6 +71,8 @@ ___
 * [creating exercises](https://github.com/elewa-academy/creating-exercises)  
 
 ### _Resources_    
+* [effective learning](https://github.com/elewa-academy/effective-learning)  
+* [example snippet study](https://github.com/elewa-academy/12345-345)  
 * JavaScript:  
   * [primitives & type casting](https://github.com/elewa-academy/primitive-types)   
   * [expressions](https://github.com/elewa-academy/expressions)   
@@ -79,9 +81,10 @@ ___
   * [lexical scope](https://github.com/elewa-academy/lexical-scope)  
   * [conditionals](https://github.com/elewa-academy/conditionals)  
 * Using JavaScript:  
-  * [Code Specs](https://github.com/elewa-academy/code-specs)
-  * [Testing 101](https://github.com/elewa-academy/testing-101)
-  * [Mapping Conditional Checks](https://github.com/elewa-academy/mapping-conditional-checks)
-  * [Abstractions](https://github.com/elewa-academy/abstractions)
-* [computation]()  
+  * [JS Toolkit](https://github.com/elewa-academy/js-tool-kit/blob/master/learning-environments.md)  
+  * [Code Specs](https://github.com/elewa-academy/code-specs)  
+  * [Testing 101](https://github.com/elewa-academy/testing-101)  
+  * [Mapping Conditional Checks](https://github.com/elewa-academy/mapping-conditional-checks)  
+  * [Abstractions](https://github.com/elewa-academy/abstractions)  
+* [computation]()    
 * [JS engines]()  
