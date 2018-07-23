@@ -1,5 +1,5 @@
 <details>
-  <summary>[Click to expand](Home)</summary>  
+  [<summary>Click to expand</summary>](Home)  
   whatever  <br>
   chaire  
 
