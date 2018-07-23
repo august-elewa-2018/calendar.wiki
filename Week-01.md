@@ -78,5 +78,10 @@ ___
   * [block scope](https://github.com/elewa-academy/block-scope)  
   * [lexical scope](https://github.com/elewa-academy/lexical-scope)  
   * [conditionals](https://github.com/elewa-academy/conditionals)  
+* Using JavaScript:  
+  * [Code Specs](https://github.com/elewa-academy/code-specs)
+  * [Testing 101](https://github.com/elewa-academy/testing-101)
+  * [Mapping Conditional Checks](https://github.com/elewa-academy/mapping-conditional-checks)
+  * [Abstractions](https://github.com/elewa-academy/abstractions)
 * [computation]()  
 * [JS engines]()  
