@@ -1,1 +1,4 @@
-Week-02.md
+exercises:
+* breaking down solutions
+* building up solutions
+* debug-off's
