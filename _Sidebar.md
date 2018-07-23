@@ -1,6 +1,6 @@
 [home](home)  
-[week 1](Week-01)
-[week 2](Week-02)  
+[week 1](Week-01)  
+[week 2](Week-02)    
 [week 3](Week-03)  
 [week 4](Week-04)  
 [week 5](Week-05)  
