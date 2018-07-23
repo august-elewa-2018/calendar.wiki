@@ -80,6 +80,7 @@ ___
   * [block scope](https://github.com/elewa-academy/block-scope)  
   * [lexical scope](https://github.com/elewa-academy/lexical-scope)  
   * [conditionals](https://github.com/elewa-academy/conditionals)  
+  * [parsonizer](https://elewa-academy.github.io/parsons/)  
 * Using JavaScript:  
   * [JS Toolkit](https://github.com/elewa-academy/js-tool-kit/blob/master/learning-environments.md)  
   * [Code Specs](https://github.com/elewa-academy/code-specs)  
