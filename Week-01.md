@@ -1,8 +1,19 @@
-__Week Objectives__  
+# __Week Objectives__  
+
+> programming = data + manipulation  
+
+* [Computing & JavaScript Engines](#computing--javascript-engines)  
+* [Computer & GitHub Setup](#computer--github-setup)    
+* [JS Notional Machine](#js-notional-machine)  
+* [JavaScript Language](#javascript-language)  
+* [Programming Skills](#programming-skillz)  
+* [Exercises](#exercises)  
+* [Resources](#resources)  
+
+
+___
   
-programming = data + manipulation  
-  
-_Computing & JavaScript Engines:_  
+### _Computing & JavaScript Engines:_  
 * Computation: transforming initial state to final state  
 * data -> manipulation -> data -> ... -> manipulation -> data  
 * JS engines are computation machines:   
@@ -10,11 +21,11 @@ _Computing & JavaScript Engines:_
   * available manipulations = _expressions_  
   * instructions = _valid JS text file_  
 
-* Computer & GitHub setup:
+### _Computer & GitHub Setup_
   * _GitHub_: index, js-reference, error-log, vocabulary, portfolio
   * _computer: /notes, vs code, node, chrome, bash
 
-_JS Notional Machine:_    
+### _JS Notional Machine_    
 * Tracking type conversions    
 * Tracking values through execution    
 * "Collapsing" expressions    
@@ -22,7 +33,7 @@ _JS Notional Machine:_
 * Sketching variables, scope & primitives  
 * Diagramming conditional flow  
 
-_JavaScript language:_    
+### _JavaScript language_    
 * All primitive types  
 * Implicit & explicit coercion  
 * Operations: unary, binary, ternary  
@@ -40,20 +51,20 @@ _JavaScript language:_
   * lexical scope  
 * Console. log(); assert();  
 
-_Programming skillzz:_  
+### _Programming skillzz_  
 * Expanding & debugging expressions  
 * Building trace blocks  
 * Unit testing  
 * Specs & documentation  
 * Using ChromeDev console  
 
-_Exercises:_  
+### _Exercises_  
 * [snippet studies](https://github.com/elewa-academy/snippet-studies)  
 * [an errors](https://github.com/elewa-academy/an-error)  
 * [expansions](https://github.com/elewa-academy/expansions)  
 * [creating exercises](https://github.com/elewa-academy/creating-exercises)  
 
-_Resources:_  
+### _Resources_  
 * [primitives & type casting](https://github.com/elewa-academy/primitive-types)  
 * [computation]()  
 * [JS engines]()  
