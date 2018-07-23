@@ -1,6 +1,6 @@
 <details>
   <summary>Click to expand</summary>  
-  whatever  
+  whatever  <br>
   chaire  
 
 </details>
