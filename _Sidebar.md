@@ -1,6 +1,6 @@
 <details>
   <summary>Click to expand</summary>
-  [whatever](Home)    <br>
+  <a href="./home">whatever</a>    <br>
   chaire  
 
 </details>
