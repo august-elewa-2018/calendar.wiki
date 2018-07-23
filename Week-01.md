@@ -28,6 +28,12 @@ ___
 * Tracking values through execution    
 * "Collapsing" expressions    
 * Building Trace Blocks    
+* Program lifecycle: 
+  * source-time (script.js)
+  * build-time (creation phase) 
+  * initial state
+  * run-time (execution phase)
+  * final state
 * Sketching variables, scope & primitives  
 * Diagramming conditional flow  
 
