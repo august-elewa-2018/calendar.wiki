@@ -1,4 +1,1 @@
-exercises:
-* breaking down solutions
-* building up solutions
-* debug-off's
+week 2
