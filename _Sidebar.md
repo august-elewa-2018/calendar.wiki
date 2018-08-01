@@ -78,4 +78,5 @@
   <a href="./10-3-wednesday">- wednesday</a>    <br>  
   <a href="./10-4-thursday">- thursday</a>    <br>  
   <a href="./10-5-friday">- friday</a>    <br>  
-</details>  
+</details>     
+[general resources](https://github.com/elewa-academy/General-Resources/wiki)  
