@@ -4,3 +4,4 @@ Snippet Studying:
   * [expression example](https://github.com/elewa-academy/12345-345)
   * [scope example](https://github.com/elewa-academy/block-scope-let-vs-var#index)    
 * [creating exercises](https://github.com/elewa-academy/creating-exercises)  
+* [js toolkit](https://github.com/elewa-academy/js-tool-kit/blob/master/learning-environments.md)
