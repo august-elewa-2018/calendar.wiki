@@ -8,3 +8,5 @@ Snippet Studying:
 *  Student repos :  
     1. [Ludo](https://github.com/LudovicGouverneur/Snip_Example_1.git)
     2. [Daniel](https://github.com/dleufer/snippetstudy-primitives)
+    3. [Prachi](https://github.com/prachimehta1214/PrimitiveTypeSnippet1ByEvan/)
+
