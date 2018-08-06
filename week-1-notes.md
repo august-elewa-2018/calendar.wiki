@@ -1,5 +1,4 @@
 __Monday__
-
 * Snippet Studying:
   * [replit from class](https://repl.it/@colevandersWands/primitive-types)
   * [snippet study repos](https://github.com/elewa-academy/snippet-studies/blob/master/readme.txt)
@@ -19,3 +18,6 @@ __Monday__
     * [example](https://github.com/august-elewa-2018/unexpected-token)
   * [self-assessment](https://github.com/elewa-academy/self-assessment/tree/master)
   * [creating snippets](https://github.com/elewa-academy/creating-snippets)
+
+__Tuesday__
+* [gists](https://developer.github.com/v3/gists/#edit-a-gist)
