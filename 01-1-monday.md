@@ -1,3 +1,5 @@
+__Monday__
+
 Snippet Studying:
 * [replit from class](https://repl.it/@colevandersWands/primitive-types)
 * [snippet study repos](https://github.com/elewa-academy/snippet-studies/blob/master/readme.txt)
