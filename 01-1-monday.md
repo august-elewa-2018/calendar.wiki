@@ -1,19 +1,19 @@
 __Monday__
 
-Snippet Studying:
-* [replit from class](https://repl.it/@colevandersWands/primitive-types)
-* [snippet study repos](https://github.com/elewa-academy/snippet-studies/blob/master/readme.txt)
-  * [expression example](https://github.com/elewa-academy/12345-345)
-  * [scope example](https://github.com/elewa-academy/block-scope-let-vs-var#index)    
-* [creating exercises](https://github.com/elewa-academy/creating-exercises)  
-* [js toolkit](https://github.com/elewa-academy/js-tool-kit/blob/master/learning-environments.md)  
-*  Student repos :  
-    1. [Ludo](https://github.com/LudovicGouverneur/Snip_Example_1.git)
-    2. [Daniel](https://github.com/dleufer/snippetstudy-primitives)
-    3. [Prachi](https://github.com/prachimehta1214/PrimitiveTypeSnippet1ByEvan/)
-    4. [Devendra](https://github.com/devendrk/primitive-types-coercion-)
-    5. [João](https://github.com/Joaoviana/Code-Snippet-Primitive-Types-and-Type-Conversions)
-    6. [Celine](https://github.com/Souwy/Snippetstudy-primitives)
-* making diagrams: [sketchboard](https://sketchboard.io)  
-* [an-error writeup](https://github.com/elewa-academy/an-error/blob/master/README.txt)
-  * [example](https://github.com/august-elewa-2018/unexpected-token)
+* Snippet Studying:
+  * [replit from class](https://repl.it/@colevandersWands/primitive-types)
+  * [snippet study repos](https://github.com/elewa-academy/snippet-studies/blob/master/readme.txt)
+    * [expression example](https://github.com/elewa-academy/12345-345)
+    * [scope example](https://github.com/elewa-academy/block-scope-let-vs-var#index)    
+  * [creating exercises](https://github.com/elewa-academy/creating-exercises)  
+  * [js toolkit](https://github.com/elewa-academy/js-tool-kit/blob/master/learning-environments.md)  
+  *  Student repos :  
+      1. [Ludo](https://github.com/LudovicGouverneur/Snip_Example_1.git)
+      2. [Daniel](https://github.com/dleufer/snippetstudy-primitives)
+      3. [Prachi](https://github.com/prachimehta1214/PrimitiveTypeSnippet1ByEvan/)
+      4. [Devendra](https://github.com/devendrk/primitive-types-coercion-)
+      5. [João](https://github.com/Joaoviana/Code-Snippet-Primitive-Types-and-Type-Conversions)
+      6. [Celine](https://github.com/Souwy/Snippetstudy-primitives)
+  * making diagrams: [sketchboard](https://sketchboard.io)  
+  * [an-error writeup](https://github.com/elewa-academy/an-error/blob/master/README.txt)
+    * [example](https://github.com/august-elewa-2018/unexpected-token)
