@@ -18,3 +18,4 @@ __Monday__
   * [an-error writeup](https://github.com/elewa-academy/an-error/blob/master/README.txt)
     * [example](https://github.com/august-elewa-2018/unexpected-token)
   * [self-assessment](https://github.com/elewa-academy/self-assessment/tree/master)
+  * [creating snippets](https://github.com/elewa-academy/creating-snippets)
