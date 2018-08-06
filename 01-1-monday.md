@@ -13,5 +13,5 @@ Snippet Studying:
     5. [João](https://github.com/Joaoviana/Code-Snippet-Primitive-Types-and-Type-Conversions)
     6. [Celine](https://github.com/Souwy/Snippetstudy-primitives)
 * making diagrams: [sketchboard](https://sketchboard.io)  
-* [an-error](https://github.com/elewa-academy/an-error/blob/master/README.txt)
-
+* [an-error writeup](https://github.com/elewa-academy/an-error/blob/master/README.txt)
+  * [example](https://github.com/august-elewa-2018/unexpected-token)
