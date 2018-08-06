@@ -1,11 +1,7 @@
 [home](home)  
 <details>  
   <summary><a href="./01-0-readme">Week 1</summary>  
-  <a href="./01-1-monday">- monday</a>    <br>  
-  <a href="./01-2-tuesday">- tuesday</a>    <br>  
-  <a href="./01-3-wednesday">- wednesday</a>    <br>  
-  <a href="./01-4-thursday">- thursday</a>    <br>  
-  <a href="./01-5-friday">- friday</a>    <br>  
+  <a href="./01-1-monday">- notes</a>    <br> 
 </details>  
 <details>  
   <summary><a href="./02-0-readme">Week 2</summary>  
