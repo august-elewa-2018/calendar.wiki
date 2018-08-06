@@ -1,1 +1,6 @@
-01-1-monday.md
+Snippet Studying:
+* [replit from class](https://repl.it/@colevandersWands/primitive-types)
+* [snippet study repos](https://github.com/elewa-academy/snippet-studies/blob/master/readme.txt)
+  * [expression example](https://github.com/elewa-academy/12345-345)
+  * [scope example](https://github.com/elewa-academy/block-scope-let-vs-var#index)    
+* [creating exercises](https://github.com/elewa-academy/creating-exercises)  
