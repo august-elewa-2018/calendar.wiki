@@ -5,3 +5,5 @@ Snippet Studying:
   * [scope example](https://github.com/elewa-academy/block-scope-let-vs-var#index)    
 * [creating exercises](https://github.com/elewa-academy/creating-exercises)  
 * [js toolkit](https://github.com/elewa-academy/js-tool-kit/blob/master/learning-environments.md)
+* Student repos
+* [Ludo](https://github.com/LudovicGouverneur/Snip_Example_1.git)
