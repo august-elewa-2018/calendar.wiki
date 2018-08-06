@@ -6,5 +6,5 @@ Snippet Studying:
 * [creating exercises](https://github.com/elewa-academy/creating-exercises)  
 * [js toolkit](https://github.com/elewa-academy/js-tool-kit/blob/master/learning-environments.md)  
   
-Student repos :
+*  Student repos :
 1. [Ludo](https://github.com/LudovicGouverneur/Snip_Example_1.git)
