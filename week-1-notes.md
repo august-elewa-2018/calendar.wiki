@@ -14,7 +14,6 @@ __Monday__
       5. [João](https://github.com/Joaoviana/Code-Snippet-Primitive-Types-and-Type-Conversions)
       6. [Celine](https://github.com/Souwy/Snippetstudy-primitives)
       7. [Devendra](https://github.com/devendrk/seeaString)
-
   * making diagrams: [sketchboard](https://sketchboard.io)  
   * [an-error writeup](https://github.com/elewa-academy/an-error/blob/master/README.txt)
     * [example](https://github.com/august-elewa-2018/unexpected-token)
