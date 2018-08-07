@@ -42,3 +42,5 @@ __Tuesday__
 
 __Wednesday__
 * [the value swap](https://github.com/elewa-academy/value-swap)
+* [function definition vs execution](https://gist.github.com/colevandersWands/20f5dc4ffe8215d0c9cedda52eb05584)
+* [lexical vs block scopes](https://gist.github.com/colevandersWands/557c6f7f770eaecfcb6216c893e69166)
