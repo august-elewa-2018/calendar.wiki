@@ -30,4 +30,4 @@ __Tuesday__
   3. [Ludo](https://github.com/LudovicGouverneur/Snip2_StringMethodEx.git)
   4. [Prachi](https://github.com/prachimehta1214/Methods)  
 * [snippet for error log](https://goo.gl/GWivb1)
-
+* [see a string trace block](https://goo.gl/pvLPGd)
