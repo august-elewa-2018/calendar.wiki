@@ -33,3 +33,4 @@ __Tuesday__
   * [another, same error](https://goo.gl/yLW7oR)
 * [see a string trace block](https://goo.gl/pvLPGd)
 * [block scope](https://github.com/elewa-academy/scope-and-control-flow/tree/master/1-block-scope/nesting-scopes)
+* [parsons practice](https://elewa-academy.github.io/parsons/)
