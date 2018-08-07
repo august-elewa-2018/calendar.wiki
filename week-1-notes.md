@@ -23,3 +23,5 @@ __Tuesday__
 * [gists](https://developer.github.com/v3/gists/#edit-a-gist)
 * [expansions](https://github.com/elewa-academy/expansions)
 * [see a string](https://repl.it/@colevandersWands/see-a-string)
+  1. [Daniel](https://github.com/dleufer/snippetstudy_plus-ee/blob/master/README.md)
+
