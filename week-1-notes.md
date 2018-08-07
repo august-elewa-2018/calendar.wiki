@@ -28,6 +28,6 @@ __Tuesday__
   1. [Daniel](https://github.com/dleufer/snippetstudy_plus-ee/blob/master/README.md)
   2. [João](https://github.com/Joaoviana/Expansions)
   3. [Ludo](https://github.com/LudovicGouverneur/Snip2_StringMethodEx.git)
-  4. [Prachi](https://github.com/prachimehta1214/Methods)
-
+  4. [Prachi](https://github.com/prachimehta1214/Methods)  
+* [snippet for error log](https://goo.gl/GWivb1)
 
