@@ -32,6 +32,10 @@ __Tuesday__
 * [snippet for error log](https://goo.gl/GWivb1)
   * [another, same error](https://goo.gl/yLW7oR)
 * [see a string trace block](https://goo.gl/pvLPGd)
+* from JS fundamentals
+  * [vars & types](https://github.com/elewa-academy/variables-and-types) - covers objects & arrays, but be patient
+  * [scope & control flow](https://github.com/elewa-academy/scope-and-control-flow) - covers loops & conditionals, but be patient
 * [block scope](https://github.com/elewa-academy/scope-and-control-flow/tree/master/1-block-scope/nesting-scopes)
   * [nested blocks](https://github.com/elewa-academy/nesting-blocks-let)
-* [parsons practice - vars, scope, control flow](https://elewa-academy.github.io/parsons/)
+* [parsons: vars, scope, control flow, and DIY](https://elewa-academy.github.io/parsons/)
+* [reference vs value](https://github.com/elewa-academy/reference-vs-value) - how variable relate to values
