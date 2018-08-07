@@ -25,6 +25,7 @@ __Tuesday__
 * [see a string](https://repl.it/@colevandersWands/see-a-string)
   1. [Daniel](https://github.com/dleufer/snippetstudy_plus-ee/blob/master/README.md)
   2. [João](https://github.com/Joaoviana/Expansions)
+  3. [Ludo](https://github.com/LudovicGouverneur/Snip2_StringMethodEx.git)
 
 
 
