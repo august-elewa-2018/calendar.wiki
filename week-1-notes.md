@@ -38,3 +38,4 @@ __Tuesday__
   * [nested blocks](https://github.com/elewa-academy/nesting-blocks-let)
 * [parsons: vars, scope, control flow, and DIY](https://elewa-academy.github.io/parsons/)
 * [reference vs value](https://github.com/elewa-academy/reference-vs-value) - how variable relate to values
+* [blocks & hoisting](https://github.com/elewa-academy/hoisting-and-blocks/tree/master) - visible, declared, defined, hoisted
