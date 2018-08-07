@@ -24,4 +24,7 @@ __Tuesday__
 * [expansions](https://github.com/elewa-academy/expansions)
 * [see a string](https://repl.it/@colevandersWands/see-a-string)
   1. [Daniel](https://github.com/dleufer/snippetstudy_plus-ee/blob/master/README.md)
+  2. [João](https://github.com/Joaoviana/Expansions)
+
+
 
