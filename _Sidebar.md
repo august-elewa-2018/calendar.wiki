@@ -1,4 +1,5 @@
 [home](home)  
+[daily schedule](daily-schedule)
 <details>  
   <summary><a href="./01-0-readme">Week 1</summary>  
   <a href="./week-1-notes">- notes</a>    <br> 
