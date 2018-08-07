@@ -41,6 +41,19 @@ __Tuesday__
 * [blocks & hoisting](https://github.com/elewa-academy/hoisting-and-blocks/tree/master) - visible, declared, defined, hoisted
 
 __Wednesday__
-* [the value swap](https://github.com/elewa-academy/value-swap)
-* [function definition vs execution](https://gist.github.com/colevandersWands/20f5dc4ffe8215d0c9cedda52eb05584)
-* [lexical vs block scopes](https://gist.github.com/colevandersWands/557c6f7f770eaecfcb6216c893e69166)
+expansions goals: 
+  * we will together design 6 expressions to study
+  * goal: complete expansions through step 1 for at least 4 of them
+  * thursday we will take them to step 2
+  * between all snippets there will be at least:
+    * 3 Boolean operators
+    * 2 unary operators
+    * 3 binary operators
+    * 3 instances of implicit type coercion
+    * 2 string methods
+variables - yes for sure
+  * [the value swap](https://github.com/elewa-academy/value-swap)
+  * [assignment vs comparison](https://gist.github.com/colevandersWands/01f3f6df5dbaa30fb256c4ddd28d9d1d)
+functions - possibly, depending on time
+  * [function definition vs execution](https://gist.github.com/colevandersWands/20f5dc4ffe8215d0c9cedda52eb05584)
+  * [lexical vs block scopes](https://gist.github.com/colevandersWands/557c6f7f770eaecfcb6216c893e69166)
