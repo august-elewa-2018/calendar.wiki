@@ -40,7 +40,7 @@ __Tuesday__
 * [reference vs value](https://github.com/elewa-academy/reference-vs-value) - how variable relate to values
 * [blocks & hoisting](https://github.com/elewa-academy/hoisting-and-blocks/tree/master) - visible, declared, defined, hoisted
 
-__Wednesday__
+__Wednesday__  
 expansions goals: 
   * we will together design 6 expressions to study
   * goal: complete expansions through step 1 for at least 4 of them
