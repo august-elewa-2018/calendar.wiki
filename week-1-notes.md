@@ -39,6 +39,7 @@ __Tuesday__
 * [parsons: vars, scope, control flow, and DIY](https://elewa-academy.github.io/parsons/)
 * [reference vs value](https://github.com/elewa-academy/reference-vs-value) - how variable relate to values
 * [blocks & hoisting](https://github.com/elewa-academy/hoisting-and-blocks/tree/master) - visible, declared, defined, hoisted
+* [increment & implicit coercion](https://repl.it/@colevandersWands/increment-implicit-coercion)
 
 __Wednesday__  
 * expansions goals:   
