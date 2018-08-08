@@ -51,7 +51,7 @@ __Wednesday__
     * 3 binary operators  
     * 3 instances of implicit type coercion  
     * 2 string methods  
-* src -> creation -> runtime
+* src -> creation -> execution -> final state
   * block scope variables
 * variables - yes for sure  
   * [the value swap](https://github.com/elewa-academy/value-swap)  
