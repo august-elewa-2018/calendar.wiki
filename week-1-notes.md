@@ -61,3 +61,4 @@ __Wednesday__
   * [function definition vs execution](https://gist.github.com/colevandersWands/20f5dc4ffe8215d0c9cedda52eb05584)  
   * [lexical vs block scopes](https://gist.github.com/colevandersWands/557c6f7f770eaecfcb6216c893e69166)  
   * [hoisting functions](https://gist.github.com/maxogden/4bed247d9852de93c94c)  
+* [Vocab: Objects](https://github.com/elewa-academy/vocab-object/tree/master)
