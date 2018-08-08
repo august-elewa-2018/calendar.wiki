@@ -65,4 +65,4 @@ __Wednesday__
 * [Vocab: Objects](https://github.com/elewa-academy/vocab-object/tree/master)  
 * [today's snippets](https://repl.it/@colevandersWands/snippets-day-3)
 * [operator precedence](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Operator_Precedence)
-* [increment & implicit coercion](https://repl.it/@colevandersWands/increment-implicit-coercion)
+* increment & implicit coercion: [replit](https://repl.it/@colevandersWands/increment-implicit-coercion), [pytut](https://goo.gl/2S49FL)
