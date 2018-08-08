@@ -63,6 +63,6 @@ __Wednesday__
   * [lexical vs block scopes](https://gist.github.com/colevandersWands/557c6f7f770eaecfcb6216c893e69166)    
   * [hoisting functions](https://gist.github.com/maxogden/4bed247d9852de93c94c)    
 * [Vocab: Objects](https://github.com/elewa-academy/vocab-object/tree/master)  
-* [today's snippets](https://repl.it/@colevandersWands/snippets-day-3)
+* [today's expressions](https://repl.it/@colevandersWands/expressions-day-3)
 * [operator precedence](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Operator_Precedence)
 * increment & implicit coercion: [replit](https://repl.it/@colevandersWands/increment-implicit-coercion), [pytut](https://goo.gl/2S49FL)
