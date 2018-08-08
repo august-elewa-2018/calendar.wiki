@@ -63,3 +63,4 @@ __Wednesday__
   * [hoisting functions](https://gist.github.com/maxogden/4bed247d9852de93c94c)    
 * [Vocab: Objects](https://github.com/elewa-academy/vocab-object/tree/master)  
 * [today's snippets](https://repl.it/@colevandersWands/snippets-day-3)
+* [operator precedence](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Operator_Precedence)
