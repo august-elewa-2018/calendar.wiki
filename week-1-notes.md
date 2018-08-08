@@ -55,6 +55,7 @@ __Wednesday__
   * block scope variables
 * variables - yes for sure  
   * [the value swap](https://github.com/elewa-academy/value-swap)  
+  * [reference vs value](https://github.com/elewa-academy/reference-vs-value)
   * [assignment vs comparison](https://gist.github.com/colevandersWands/01f3f6df5dbaa30fb256c4ddd28d9d1d)  
 * functions - possibly, depending on time  
   * [function definition vs execution](https://gist.github.com/colevandersWands/20f5dc4ffe8215d0c9cedda52eb05584)  
