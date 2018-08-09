@@ -92,3 +92,4 @@ __Friday__
   * ui components
   * gallery of functions
 * finish already!
+* [this](https://github.com/Souwy/Snippetstudy_Hoisting)
