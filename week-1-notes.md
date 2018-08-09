@@ -82,5 +82,8 @@ __Thursday__
 
 __Friday__
 * recap main objectives for week 1
-* [separation of concerns](https://github.com/elewa-academy/separation-of-concerns): 3 layer architecture
+* [separation of concerns](https://github.com/elewa-academy/separation-of-concerns):
+  * 3 layer architecture
+  * ui components
+  * gallery of functions
 * finish already!
