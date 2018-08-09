@@ -80,3 +80,6 @@ __Thursday__
   * inspecting scripts: [expansions](https://elewa-academy.github.io/expansions/1-break-down/index.html), [snippet studies](https://elewa-academy.github.io/block-scope-let-vs-var/)
   * making trace-tables: [see table](https://elewa-academy.github.io/see-table/), [op: price & boo](https://elewa-academy.github.io/operators-precedence-and-boolean/1-break-down/index.html), [12345 -> 345](https://elewa-academy.github.io/operators-precedence-and-boolean/2-trace-table/index.html)  
 * [separation of concerns](https://github.com/elewa-academy/separation-of-concerns): 3 layer architecture
+
+__Friday__
+* finish already
