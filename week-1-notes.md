@@ -82,6 +82,10 @@ __Thursday__
 
 __Friday__
 * recap main objectives for week 1
+  * understand javascript as a machine you can open up and understand
+  * familiarity with tools and workflow
+  * adopting the right attitude to learning code
+  * how the diagrams fit together
 * [separation of concerns](https://github.com/elewa-academy/separation-of-concerns):
   * 3 layer architecture
   * ui components
