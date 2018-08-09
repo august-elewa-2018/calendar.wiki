@@ -75,6 +75,7 @@ __Thursday__
   * making good exercises
   * copy-pasting to github
   * [chromedev resources](https://github.com/elewa-academy/chromdev-inspector)  
+  * [class practice example](https://github.com/elewa-academy/addition-assignment-str-num/tree/master)
 * expansions:
   * inspecting scripts: [expansions](https://elewa-academy.github.io/expansions/1-break-down/index.html), [snippet studies](https://elewa-academy.github.io/block-scope-let-vs-var/)
   * making trace-tables: [see table](https://elewa-academy.github.io/see-table/), [op: price & boo](https://elewa-academy.github.io/operators-precedence-and-boolean/1-break-down/index.html), [12345 -> 345](https://elewa-academy.github.io/operators-precedence-and-boolean/2-trace-table/index.html)  
