@@ -87,9 +87,8 @@ __Friday__
   * familiarity with tools and workflow
   * adopting the right attitude to learning code
   * how the diagrams fit together
-* [separation of concerns](https://github.com/elewa-academy/separation-of-concerns):
-  * 3 layer architecture
-  * ui components
-  * gallery of functions
+* brief over git
+  * watch [this video](https://www.youtube.com/watch?v=1ffBJ4sVUb4) over the weekend
+  * on monday we make our click-drag parsons
 * show-and-tell github accounts
 * finish already!
