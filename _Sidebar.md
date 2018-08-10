@@ -6,11 +6,7 @@
 </details>  
 <details>  
   <summary><a href="./02-0-readme">Week 2</summary>  
-  <a href="./02-1-monday">- monday</a>    <br>  
-  <a href="./02-2-tuesday">- tuesday</a>    <br>  
-  <a href="./02-3-wednesday">- wednesday</a>    <br>  
-  <a href="./02-4-thursday">- thursday</a>    <br>  
-  <a href="./02-5-friday">- friday</a>    <br>  
+  <a href="./week-2-notes">- notes</a>    <br>
 </details>  
 <details>  
   <summary><a href="./03-0-readme">Week 3</summary>  
