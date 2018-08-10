@@ -91,5 +91,5 @@ __Friday__
   * 3 layer architecture
   * ui components
   * gallery of functions
+* show-and-tell github accounts
 * finish already!
-* [this](https://github.com/Souwy/Snippetstudy_Hoisting)
