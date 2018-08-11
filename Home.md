@@ -5,3 +5,13 @@ Each week's page contains the learning objectives for that week.  what we cover 
 [Snippet Study template](https://raw.githubusercontent.com/Souwy/JS-Reference/master/Snippetstudy-template.md)
 
 [Error-log template](https://raw.githubusercontent.com/Souwy/Error-logs/master/Error-log-template.md)
+
+___
+
+
+* https://github.com/devendrk
+* https://github.com/Souwy
+* https://github.com/dleufer
+* https://github.com/Joaoviana
+* https://github.com/LudovicGouverneur
+* https://github.com/prachimehta1214
