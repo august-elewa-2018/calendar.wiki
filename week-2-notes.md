@@ -17,3 +17,7 @@ __Monday__
   * 3 layer architecture
   * ui components
   * gallery of functions
+* javascript (if we get to it)
+  * comma
+  * ternary
+  * statements vs expressions. (via comma)
