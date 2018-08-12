@@ -20,6 +20,7 @@ __Monday__
 * javascript (if we get to it)
   * comma, ternary, statement vs. expression
     * let a = 0, b = a + 1, c = b + 1, d = e = ((a++, b++ === a) ? c++ : ++c), output = d += c += b += a;
+    * comma is like a statement/expression assessor
     * [mdn](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Comma_Operator), [2ality](http://2ality.com/2012/09/expressions-vs-statements.html), [statements, expressions](https://dev.to/promhize/javascript-in-depth-all-you-need-to-know-about-expressions-statements-and-expression-statements-5k2), [when?](https://blog.mariusschulz.com/2015/11/17/the-comma-operator-in-javascript), [snippet study](https://github.com/elewa-academy/nesting-blocks-let/blob/master/README.md), [i-programmer](https://www.i-programmer.info/programming/javascript/6524-the-confusing-comma-in-javascript.html), [js weblog](https://javascriptweblog.wordpress.com/2011/04/04/the-javascript-comma-operator/)
 * maybe [some python](https://blog.underdog.io/python-for-javascript-developers/)?  
   * pytut is down for js
