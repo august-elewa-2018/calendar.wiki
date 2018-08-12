@@ -21,5 +21,5 @@ __Monday__
   * comma
   * ternary
   * statements vs expressions. (via comma)
-* maybe some python?  
+* maybe [some python](https://blog.underdog.io/python-for-javascript-developers/)?  
   * pytut is down for js
