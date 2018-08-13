@@ -1,6 +1,7 @@
 __Monday__ 
 * recap main objectives for week 1
   * programming is computation is controlling the incremental transformation of data
+  * [the computers diagram](https://docs.google.com/presentation/d/1mA5aAMe-FMEVyDmJm4PacDgVwQWvU87FWu-O8jK4gpQ/edit?usp=sharing) - first draft
   * understand javascript as a machine you can open up and understand
   * familiarity with tools and workflow
   * adopting the right attitude to learning code
