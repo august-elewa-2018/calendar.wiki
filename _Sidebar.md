@@ -5,16 +5,12 @@
   <a href="./week-1-notes">- notes</a>    <br> 
 </details>  
 <details>  
-  <summary><a href="./02-0-readme">Week 2</summary>  
+  <summary><a href="./week-2">Week 2</summary>  
   <a href="./week-2-notes">- notes</a>    <br>
 </details>  
 <details>  
-  <summary><a href="./03-0-readme">Week 3</summary>  
-  <a href="./03-1-monday">- monday</a>    <br>  
-  <a href="./03-2-tuesday">- tuesday</a>    <br>  
-  <a href="./03-3-wednesday">- wednesday</a>    <br>  
-  <a href="./03-4-thursday">- thursday</a>    <br>  
-  <a href="./03-5-friday">- friday</a>    <br>  
+  <summary><a href="./week-3">Week 3</summary>  
+  <a href="./week-3-monday">- monday</a>    <br>  
 </details>  
 <details>  
   <summary><a href="./04-0-readme">Week 4</summary>  
