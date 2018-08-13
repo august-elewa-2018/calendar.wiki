@@ -6,6 +6,7 @@ __Monday__
   * adopting the right attitude to learning code
   * how the diagrams fit together
 * completing an expansion through first steps
+  * [break-down to trace-block](https://repl.it/@colevandersWands/break-down-to-trace-block)
   * [addass str num](https://github.com/elewa-academy/addition-assignment-str-num)
   * [js-parsons-starter](https://github.com/elewa-academy/js-parsons-starter)
   * [using starter repos](https://github.com/elewa-academy/using-starter-repos)
