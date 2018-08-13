@@ -44,7 +44,4 @@ __Thursday__
 * expansions: document
 
 __Friday__
-* abstract tracing
-  * diagram
-  * variable profiles
 * review & catch-up
