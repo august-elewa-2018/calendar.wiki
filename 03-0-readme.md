@@ -1,1 +1,1 @@
-w-01-readme.md
+finish expansions, start analyzing solutions
