@@ -43,9 +43,9 @@ __Tuesday__
 
 
 __Wednesday__
-* reference types (objects, arrays, ...)
+* reference types
   * deeper
-  * maps, symbols
+  * loops & nested reference types
 * error handling
 * expansions: trace-log
 
@@ -53,6 +53,7 @@ __Thursday__
 * reference types (objects & arrays)
   * even deeper
   * primitive object conversions
+  * maps, symbols
 * lexical scope (functions)
 * expansions: document
 
