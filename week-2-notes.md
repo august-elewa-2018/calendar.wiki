@@ -41,6 +41,7 @@ __Tuesday__
   * obj/arr vids - [one](https://www.youtube.com/watch?v=ivNWS9s7vhA)
   * [secret lives of primitives](https://javascriptweblog.wordpress.com/2010/09/27/the-secret-life-of-javascript-primitives/)
 * [trace-blocking errors](https://goo.gl/q5w5nn)
+* [Trace-blocking Snippet Study (Joao)](https://github.com/Joaoviana/Trace-blocking-errors/)
 
 
 __Wednesday__
