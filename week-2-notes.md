@@ -38,7 +38,8 @@ __Tuesday__
   * js.info - [arrays](https://javascript.info/array), [array methods](https://javascript.info/array-methods)
   * [js.info - objects](https://javascript.info/object)  
   * [LTC replit](https://github.com/LearnTeachCode/pair-partners/issues/42)  
-  * obj/arr vids - [one](https://www.youtube.com/watch?v=ivNWS9s7vhA), 
+  * obj/arr vids - [one](https://www.youtube.com/watch?v=ivNWS9s7vhA)
+  * [secret lives of primitives](https://javascriptweblog.wordpress.com/2010/09/27/the-secret-life-of-javascript-primitives/)
 
 
 __Wednesday__
@@ -51,6 +52,7 @@ __Wednesday__
 __Thursday__
 * reference types (objects & arrays)
   * even deeper
+  * primitive object conversions
 * lexical scope (functions)
 * expansions: document
 
