@@ -33,6 +33,7 @@ __Tuesday__
   * watch [this video](https://www.youtube.com/watch?v=1ffBJ4sVUb4)
   * while following along on [this site](http://learngitbranching.js.org/)
 * [prototypical inheritance](https://github.com/elewa-academy/prototypical-inheritance) -> expansions
+  * [snippets to expand](https://repl.it/@colevandersWands/proto-expansions)
 
 __Wednesday__
 * reference types (objects & arrays)
