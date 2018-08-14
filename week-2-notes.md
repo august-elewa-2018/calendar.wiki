@@ -41,7 +41,7 @@ __Tuesday__
   * obj/arr vids - [one](https://www.youtube.com/watch?v=ivNWS9s7vhA)
   * [secret lives of primitives](https://javascriptweblog.wordpress.com/2010/09/27/the-secret-life-of-javascript-primitives/)
   * [dots vs brackets](https://github.com/elewa-academy/dots-vs-brackets)
-* [trace-blocking errors](https://goo.gl/psW6HB)
+* [trace-blocking errors](https://goo.gl/TayN3E)
 * [Trace-blocking Snippet Study (Joao)](https://github.com/Joaoviana/Trace-blocking-errors/)
 * i told you not to, but if you do look at constructor functions:
   * [start here](https://github.com/elewa-academy/constructor-functions/tree/master)
