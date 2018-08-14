@@ -38,6 +38,7 @@ __Tuesday__
   * js.info - [arrays](https://javascript.info/array), [array methods](https://javascript.info/array-methods)
   * [js.info - objects](https://javascript.info/object)  
   * [LTC replit](https://github.com/LearnTeachCode/pair-partners/issues/42)  
+  * obj/arr vids - [one](https://www.youtube.com/watch?v=ivNWS9s7vhA), 
 
 
 __Wednesday__
