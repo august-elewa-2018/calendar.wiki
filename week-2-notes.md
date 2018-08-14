@@ -43,7 +43,8 @@ __Tuesday__
   * [dots vs brackets](https://github.com/elewa-academy/dots-vs-brackets)
 * [trace-blocking errors](https://goo.gl/psW6HB)
 * [Trace-blocking Snippet Study (Joao)](https://github.com/Joaoviana/Trace-blocking-errors/)
-
+* i told you not to, but if you do look at constructor functions:
+  * [start here](https://github.com/elewa-academy/constructor-functions/tree/master)
 
 
 __Wednesday__
