@@ -50,7 +50,7 @@ __Wednesday__
 * reference types
   * deeper
   * loops & nested reference types
-* error handling
+* strings
 * expansions: trace-log
 
 __Thursday__
