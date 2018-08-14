@@ -42,8 +42,9 @@ __Tuesday__
 
 
 __Wednesday__
-* reference types (objects & arrays)
+* reference types (objects, arrays, ...)
   * deeper
+  * maps, symbols
 * error handling
 * expansions: trace-log
 
