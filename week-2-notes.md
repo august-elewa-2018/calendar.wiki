@@ -34,6 +34,11 @@ __Tuesday__
   * while following along on [this site](http://learngitbranching.js.org/)
 * [prototypical inheritance](https://github.com/elewa-academy/prototypical-inheritance) -> expansions
   * [snippets to expand](https://repl.it/@colevandersWands/proto-expansions)
+* practicing objects & arrays:  
+  * js.info - [arrays](https://javascript.info/array), [array methods](https://javascript.info/array-methods)
+  * [js.info - objects](https://javascript.info/object)  
+  * [LTC replit](https://github.com/LearnTeachCode/pair-partners/issues/42)  
+
 
 __Wednesday__
 * reference types (objects & arrays)
