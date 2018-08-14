@@ -37,10 +37,13 @@ __Tuesday__
 
 __Wednesday__
 * reference types (objects & arrays)
+  * deeper
 * error handling
 * expansions: trace-log
 
 __Thursday__
+* reference types (objects & arrays)
+  * even deeper
 * lexical scope (functions)
 * expansions: document
 
