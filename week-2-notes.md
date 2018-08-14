@@ -45,6 +45,11 @@ __Tuesday__
 * [Trace-blocking Snippet Study (Joao)](https://github.com/Joaoviana/Trace-blocking-errors/)
 * i told you not to, but if you do look at constructor functions:
   * [start here](https://github.com/elewa-academy/constructor-functions/tree/master)
+* digression: fp vs oop
+  * [pure vs. impure functions](https://gist.github.com/colevandersWands/c0f44244e72c48790c3f4778e2da291d)
+  * [oop & fp: elevator](https://gist.github.com/colevandersWands/0ecf1b70b0f9641f49e5500356dfe5b4)
+  * [oop & fp: car & gas tank](https://gist.github.com/colevandersWands/3a35a06c0450234d7ecfe721fe4095c1)
+  * [oop & fp: water bottle](https://gist.github.com/colevandersWands/190283ff2a4d0302aca88086022ab71c)
 
 
 __Wednesday__
