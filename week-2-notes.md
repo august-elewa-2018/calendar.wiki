@@ -61,12 +61,10 @@ __Wednesday__
   * [pseudo-onclick](https://gist.github.com/colevandersWands/47ecc2b554e5994b94a85434d7d1cf9d)
 
 __Thursday__
-* reference types (objects & arrays)
-  * even deeper
-  * primitive object conversions
-  * maps, symbols
 * lexical scope (functions)
-* expansions: document
+* expansions: 
+  * trace-log
+  * document
 
 __Friday__
 * review & catch-up
