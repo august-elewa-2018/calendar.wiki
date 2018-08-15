@@ -53,13 +53,10 @@ __Tuesday__
 
 
 __Wednesday__
-* reference types
-  * deeper
-  * loops & nested reference types
-* strings
 * objects vs. primitives
   * [everything is not an object](http://2ality.com/2011/03/javascript-values-not-everything-is.html)
-* expansions: trace-log
+* continuing what's started yesterday
+* [the dom](https://github.com/elewa-academy/the-dom)
 
 __Thursday__
 * reference types (objects & arrays)
