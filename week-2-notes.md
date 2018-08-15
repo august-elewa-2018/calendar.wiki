@@ -57,6 +57,7 @@ __Wednesday__
   * [everything is not an object](http://2ality.com/2011/03/javascript-values-not-everything-is.html)
 * continuing what's started yesterday
 * [the dom](https://github.com/elewa-academy/the-dom)
+  * [pseudo-onclick](https://gist.github.com/colevandersWands/47ecc2b554e5994b94a85434d7d1cf9d)
 
 __Thursday__
 * reference types (objects & arrays)
