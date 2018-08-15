@@ -57,6 +57,8 @@ __Wednesday__
   * deeper
   * loops & nested reference types
 * strings
+* objects vs. primitives
+  * [everything is not an object](http://2ality.com/2011/03/javascript-values-not-everything-is.html)
 * expansions: trace-log
 
 __Thursday__
