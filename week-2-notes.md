@@ -63,8 +63,7 @@ __Wednesday__
 __Thursday__
 * lexical scope (functions)
 * expansions: 
-  * trace-log
-  * document
+  * trace-log - main objectives
 
 __Friday__
 * review & catch-up
