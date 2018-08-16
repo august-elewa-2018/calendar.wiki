@@ -62,6 +62,7 @@ __Wednesday__
 
 __Thursday__
 * lexical scope (functions)
+  * [functions to diagram](https://repl.it/@colevandersWands/functions-to-diagram)
 * expansions: 
   * trace-log - main objectives
 
