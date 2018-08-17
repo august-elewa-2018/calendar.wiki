@@ -11,7 +11,7 @@
 <a href="./weekend-2-homework">WEEKEND HOMEWORK</a>    <br>
 <details>  
   <summary><a href="./week-3">Week 3</summary>  
-  <a href="./week-3-monday">- monday</a>    <br>  
+  <a href="./week-3-notes">- notes</a>    <br>  
 </details>  
 <details>  
   <summary><a href="./week-4">Week 4</summary>  
