@@ -14,12 +14,8 @@
   <a href="./week-3-monday">- monday</a>    <br>  
 </details>  
 <details>  
-  <summary><a href="./04-0-readme">Week 4</summary>  
-  <a href="./04-1-monday">- monday</a>    <br>  
-  <a href="./04-2-tuesday">- tuesday</a>    <br>  
-  <a href="./04-3-wednesday">- wednesday</a>    <br>  
-  <a href="./04-4-thursday">- thursday</a>    <br>  
-  <a href="./04-5-friday">- friday</a>    <br>  
+  <summary><a href="./week-4">Week 4</summary>  
+  <a href="./week-4-notes">- notes</a>    <br>  
 </details>  
 <details>  
   <summary><a href="./05-0-readme">Week 5</summary>  
