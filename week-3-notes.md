@@ -1,2 +1,6 @@
-complexity
-* trace out loops
+__Monday__
+* traceblocking  
+  * conditionals  
+  * loops  
+  * functions  
+* loadsh project intro
