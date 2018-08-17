@@ -69,7 +69,9 @@ __Thursday__
 __Friday__
 * review & catch-up
 * [functions to diagram](https://repl.it/@colevandersWands/functions-to-diagram)
-  * snippet study
-  * trace-block
+  * snippet study readme
   * click & drag parsons
-  * exercises for chromedev inspector
+  * for chromedev inspector:
+    * the complete snippet
+    * trace block
+    * additional exercises
