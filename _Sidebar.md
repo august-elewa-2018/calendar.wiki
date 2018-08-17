@@ -8,6 +8,7 @@
   <summary><a href="./week-2">Week 2</summary>  
   <a href="./week-2-notes">- notes</a>    <br>
 </details>  
+<a href="./weekend-2-homework">WEEKEND HOMEWORK</a>    <br>
 <details>  
   <summary><a href="./week-3">Week 3</summary>  
   <a href="./week-3-monday">- monday</a>    <br>  
