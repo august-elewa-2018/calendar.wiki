@@ -76,4 +76,4 @@ __Friday__
     * trace block
     * additional exercises
   * photos of any helpful diagrams
-* (Nice lil' article about compiling, hoisting and scope)[https://medium.com/@nickbalestra/javascripts-lexical-scope-hoisting-and-closures-without-mystery-c2324681d4be]
+* [Nice lil' article about compiling, hoisting and scope](https://medium.com/@nickbalestra/javascripts-lexical-scope-hoisting-and-closures-without-mystery-c2324681d4be)
