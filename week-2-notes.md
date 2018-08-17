@@ -71,7 +71,7 @@ __Friday__
 * for each function in [functions to diagram](https://repl.it/@colevandersWands/functions-to-diagram):
   * snippet study readme & repo
   * click & drag parsons
-  * js files for chromedev inspector:
+  * in exercises folder (for chromedev):
     * the complete snippet
     * trace block
     * additional exercises
