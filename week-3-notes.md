@@ -3,4 +3,5 @@ __Monday__
   * conditionals  
   * loops  
   * functions  
-* loadsh project intro
+* loadsh project intro  
+* how could [this](https://github.com/elewa-academy/General-Resources/wiki) be more helpful?
