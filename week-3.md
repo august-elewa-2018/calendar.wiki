@@ -12,13 +12,13 @@ _Refactoring_
 ___  
   
 _Programs = data & manipulations_  
-* [lodash](https://github.com/lodash/lodash)  
+* [lodash](https://github.com/elewa-academy/reading-lodash)  
 * abstract trace diagram  
 * trace-blocking complex functions  
 * documenting code  
   
 _Apps = programs & user interactions_  
-* [JS 30](https://github.com/wesbos/JavaScript30)  
+* [JS 30](https://github.com/elewa-academy/javascript-30)  
 * frontendy things  
 * css & html 
   
