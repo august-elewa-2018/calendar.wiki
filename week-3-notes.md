@@ -6,3 +6,9 @@ __Monday__
 * [testing](https://github.com/elewa-academy/testing-101)
 * loadsh project intro  
 * how could [this](https://github.com/elewa-academy/General-Resources/wiki) be more helpful?
+* npm modules
+  * [left pad](https://www.theregister.co.uk/2016/03/23/npm_left_pad_chaos/)
+  * [don't look too close](https://medium.com/@jdan/i-peeked-into-my-node-modules-directory-and-you-wont-believe-what-happened-next-b89f63d21558)
+  * [all your fault](https://hackernoon.com/whats-really-wrong-with-node-modules-and-why-this-is-your-fault-8ac9fa893823)
+  * [analyzing modules](https://github.com/elewa-student/Analyzing-Modules) - (future project)
+  * [basic security](https://github.com/elewa-academy/security-101/tree/master)
