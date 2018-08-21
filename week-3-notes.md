@@ -18,3 +18,4 @@ __Tuesday__
 * [roles of variables](http://saja.kapsi.fi/var_roles/role_list.html) - simpler things coming soon  
 * trace-blocking loops  
 * chunking together  
+* [For Loops - Let or Var](https://wesbos.com/for-of-es6/)
