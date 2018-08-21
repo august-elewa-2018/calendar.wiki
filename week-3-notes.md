@@ -12,5 +12,9 @@ __Monday__
   * [all your fault](https://hackernoon.com/whats-really-wrong-with-node-modules-and-why-this-is-your-fault-8ac9fa893823)
   * [analyzing modules](https://github.com/elewa-student/Analyzing-Modules) - (future project)
   * [basic security](https://github.com/elewa-academy/security-101/tree/master)
+* [module.exports explanation](https://stackabuse.com/how-to-use-module-exports-in-node-js/)
 
-[module.exports explanation](https://stackabuse.com/how-to-use-module-exports-in-node-js/)
+__Tuesday__
+* [roles of variables](http://saja.kapsi.fi/var_roles/role_list.html) - simpler things coming soon  
+* trace-blocking loops  
+* chunking together  
