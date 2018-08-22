@@ -19,3 +19,6 @@ __Tuesday__
 * trace-blocking loops  
 * chunking together  
 * [For Loops - Let or Var](https://wesbos.com/for-of-es6/)
+
+__Wednesday__
+* [pull requesting & merging](https://github.com/elewa-academy/pull-requesting-and-merging)
