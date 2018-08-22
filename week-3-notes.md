@@ -15,7 +15,7 @@ __Monday__
 * [module.exports explanation](https://stackabuse.com/how-to-use-module-exports-in-node-js/)
 
 __Tuesday__
-* [roles of variables](http://saja.kapsi.fi/var_roles/role_list.html) - simpler things coming soon  
+* [roles of variables](http://saja.kapsi.fi/var_roles/index.html) - simpler things coming soon  
 * trace-blocking loops  
 * chunking together  
 * [For Loops - Let or Var](https://wesbos.com/for-of-es6/)
