@@ -22,7 +22,8 @@ __Tuesday__
 
 __Wednesday__
 * [pull requesting & merging](https://github.com/elewa-academy/pull-requesting-and-merging)
-* [js-30 #25 -> Bubbles](https://github.com/elewa-academy/javascript-30)
+* [js-30 #25 -> Bubbles](https://github.com/elewa-academy/javascript-30)  
+* [closure](https://github.com/elewa-academy/closure)  
 
 __Friday__
 * go over [ultra-practical javascript](https://github.com/elewa-academy/ultra-practical-javascript)
