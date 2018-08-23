@@ -22,3 +22,9 @@ __Tuesday__
 
 __Wednesday__
 * [pull requesting & merging](https://github.com/elewa-academy/pull-requesting-and-merging)
+* [js-30 #25 -> Bubbles](https://github.com/elewa-academy/javascript-30)
+
+__Friday__
+* go over [ultra-practical javascript](https://github.com/elewa-academy/ultra-practical-javascript)
+  * finish the code over the weekend
+  * on monday we will turn it into a real repository
