@@ -30,3 +30,4 @@ __Friday__
   * finish the code over the weekend
   * on monday we will turn it into a real repository
 * [javascript & ecmascript](https://medium.freecodecamp.org/whats-the-difference-between-javascript-and-ecmascript-cba48c73a2b5)
+* Ludo => [DOM & CSS graphs](https://stackoverflow.com/questions/44044956/how-does-browser-page-lifecycle-sequence-work) Awesome references found in elewa ressources about the life cycle of the webpage. Check the images!
