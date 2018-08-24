@@ -29,3 +29,4 @@ __Friday__
 * go over [ultra-practical javascript](https://github.com/elewa-academy/ultra-practical-javascript)
   * finish the code over the weekend
   * on monday we will turn it into a real repository
+* [javascript & ecmascript](https://medium.freecodecamp.org/whats-the-difference-between-javascript-and-ecmascript-cba48c73a2b5)
