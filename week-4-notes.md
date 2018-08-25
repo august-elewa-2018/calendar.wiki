@@ -1,0 +1,13 @@
+__Monday__
+* [programmer's oath](https://github.com/elewa-academy/programmers-oath-template)
+* [ultra-practical javascript](https://github.com/elewa-academy/ultra-practical-javascript/blob/master/README.md)  
+* objects  
+    * trace-blocking them  
+    * [programming paradigms](https://github.com/elewa-academy/programming-paradigms)
+    * CRUD model objects  
+    * [video code-along](https://github.com/elewa-academy/progressive-bank-objects)  
+    * [progressive bank](https://github.com/elewa-academy/progressive-bank-objects)  
+    * in-class exercise: [clean-calc](https://github.com/elewa-academy/separation-of-concerns)  
+* [mvc-lh](https://github.com/elewa-academy/mvc-lh)  
+    * for refactoring Practical JavaScript   
+* introduce pull requests & challenges
