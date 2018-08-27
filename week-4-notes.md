@@ -31,8 +31,14 @@ __Monday & Tuesday__
 * [the clean coder](https://github.com/NileshGule/Ebooks/blob/master/The%20Clean%20Coder%20A%20Code%20of%20Conduct%20for%20Professional%20Programmers.pdf)
 
 __Wednesday__  
-* build-time diagrams & dependency injection 
-  * [mvclh calc to study](https://github.com/elewa-academy/mvclh-calc)   
+* app/component architecture:
+    * build-time diagrams & dependency injection 
+    * [cross-environment-app](https://github.com/elewa-academy/app-component-cross-environment)  
+    * [modular logic](https://github.com/elewa-academy/app-component-modular-logic)
+    * [calc to study](https://github.com/elewa-academy/mvclh-calc) - with tests  
+* testing modules & apps:  
+    * "test the smallest bits, and the largest bits."  
+    * [minimal testing libraries](https://github.com/elewa-academy/minimal-testing-libraries) 
 * JS meetup in the evening  
 
 __Thursday__  
