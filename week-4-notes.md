@@ -1,8 +1,9 @@
 __Main things this week__
 * [class review repo](https://github.com/august-elewa-2018/shared-reference/tree/master)
+    * challenges: puzzles & bugs
 * MVCLH: do cleancalc, refactor it into MVCLH, and share pieces
 * finish watch-and-code so we can do repos
-* challenges: puzzles & bugs
+
 
 __Monday & Tuesday__
 * [programmer's oath](https://github.com/elewa-academy/programmers-oath-template)
