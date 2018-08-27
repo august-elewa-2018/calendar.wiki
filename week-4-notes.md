@@ -7,7 +7,8 @@ __Main things this week__
 🥔
 
 __Monday & Tuesday__
-* [programmer's oath](https://github.com/elewa-academy/coding-is-not-about-code)
+* [programmer's oath](https://github.com/elewa-academy/coding-is-not-about-code)  
+     * [the clean coder](https://github.com/NileshGule/Ebooks/blob/master/The%20Clean%20Coder%20A%20Code%20of%20Conduct%20for%20Professional%20Programmers.pdf)
 * [ultra-practical javascript](https://github.com/elewa-academy/ultra-practical-javascript/blob/master/README.md)  
     * [trace-blocks from this tutorial](https://repl.it/@colevandersWands/watch-and-code-trace-blocks)
 * objects  
@@ -28,7 +29,7 @@ __Monday & Tuesday__
     * [a calc on pytut](https://github.com/elewa-academy/mvclh-calc-pytut/)
 * introduce pull requests & challenges
     * [pr's and merging](https://github.com/elewa-academy/pull-requesting-and-merging)  
-* [the clean coder](https://github.com/NileshGule/Ebooks/blob/master/The%20Clean%20Coder%20A%20Code%20of%20Conduct%20for%20Professional%20Programmers.pdf)
+
 
 __Wednesday__  
 * app/component architecture:
