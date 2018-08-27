@@ -20,12 +20,12 @@ __Monday & Tuesday__
     * [more examples](https://gist.github.com/colevandersWands/cc8097b59102042a878bdc9b6df89012)   
     * in-class exercise: [clean-calc](https://github.com/elewa-academy/separation-of-concerns) 
     * [Gordon's examples](https://github.com/gordonmzhu/cheatsheet-js)
-* [mvc-lh](https://github.com/elewa-academy/mvc-lh), and more practice
+* [mvc-lh](https://github.com/elewa-academy/mvc-lh), and more practice  
     * [code, specs, refactor](https://github.com/elewa-academy/code-spec-refactor)
     * refactor Practical JavaScript   
     * [planning a todo list](https://github.com/elewa-academy/planning-todo-list-mvclh/tree/master)
     * [simple list](https://github.com/elewa-academy/list-refactor-codealong)
-    * [a calculator](https://github.com/elewa-academy/mvclh-sync-async)
+    * [a calculator](https://github.com/elewa-academy/mvclh-sync-async) - ignore the async & callbacks for now
     * [a calc on pytut](https://github.com/elewa-academy/mvclh-calc-pytut/)
 * introduce pull requests & challenges
     * [pr's and merging](https://github.com/elewa-academy/pull-requesting-and-merging)  
