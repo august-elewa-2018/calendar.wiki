@@ -26,3 +26,4 @@ __Monday & Tuesday__
     * [a calculator](https://github.com/elewa-academy/mvclh-sync-async)
 * introduce pull requests & challenges
     * [pr's and merging](https://github.com/elewa-academy/pull-requesting-and-merging)  
+* [the clean coder](https://github.com/NileshGule/Ebooks/blob/master/The%20Clean%20Coder%20A%20Code%20of%20Conduct%20for%20Professional%20Programmers.pdf)
