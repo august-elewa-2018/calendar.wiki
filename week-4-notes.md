@@ -45,4 +45,6 @@ __Thursday__
 * Data Science workshop in the evening    
   
 __Friday__  
-* reverse-engineering 
+* reverse-engineering  
+    * [this code](https://github.com/elewa-academy/minimal-testing-libraries/tree/master/example-from-class)  
+    * as used in [this file](https://github.com/elewa-academy/app-component-calc/blob/master/apps/cleancalc-with-tests/test-cleancalc.js)  
