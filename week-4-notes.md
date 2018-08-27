@@ -42,4 +42,7 @@ __Wednesday__
 * JS meetup in the evening  
 
 __Thursday__  
-* Data Science workshop in the evening  
+* Data Science workshop in the evening    
+  
+__Friday__  
+* reverse-engineering 
