@@ -6,7 +6,7 @@ __Main things this week__
 
 
 __Monday & Tuesday__
-* [programmer's oath](https://github.com/elewa-academy/programmers-oath-template)
+* [programmer's oath](https://github.com/elewa-academy/coding-is-not-about-code)
 * [ultra-practical javascript](https://github.com/elewa-academy/ultra-practical-javascript/blob/master/README.md)  
     * [trace-blocks from this tutorial](https://repl.it/@colevandersWands/watch-and-code-trace-blocks)
 * objects  
