@@ -4,6 +4,7 @@ __Main things this week__
 * MVCLH: do cleancalc, refactor it into MVCLH, and share pieces
 * finish watch-and-code so we can do repos
 
+🥔
 
 __Monday & Tuesday__
 * [programmer's oath](https://github.com/elewa-academy/coding-is-not-about-code)
