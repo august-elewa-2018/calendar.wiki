@@ -13,6 +13,7 @@ __Monday & Tuesday__
 * [mvc-lh](https://github.com/elewa-academy/mvc-lh), and more practice
     * [code, specs, refactor](https://github.com/elewa-academy/code-spec-refactor)
     * refactor Practical JavaScript   
+    * [planning a todo list](https://github.com/elewa-academy/planning-todo-list-mvclh/tree/master)
     * [simple list](https://github.com/elewa-academy/list-refactor-codealong)
     * [a calculator](https://github.com/elewa-academy/mvclh-sync-async)
 * introduce pull requests & challenges
