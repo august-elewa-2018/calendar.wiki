@@ -14,4 +14,5 @@ __Monday & Tuesday__
     * [code, specs, refactor](https://github.com/elewa-academy/code-spec-refactor)
     * refactor Practical JavaScript   
     * [simple list](https://github.com/elewa-academy/list-refactor-codealong)
+    * [a calculator](https://github.com/elewa-academy/mvclh-sync-async)
 * introduce pull requests & challenges
