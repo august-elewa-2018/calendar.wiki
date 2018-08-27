@@ -24,12 +24,14 @@ __Monday & Tuesday__
     * [planning a todo list](https://github.com/elewa-academy/planning-todo-list-mvclh/tree/master)
     * [simple list](https://github.com/elewa-academy/list-refactor-codealong)
     * [a calculator](https://github.com/elewa-academy/mvclh-sync-async)
+    * [a calc on pytut](https://github.com/elewa-academy/mvclh-calc-pytut/)
 * introduce pull requests & challenges
     * [pr's and merging](https://github.com/elewa-academy/pull-requesting-and-merging)  
 * [the clean coder](https://github.com/NileshGule/Ebooks/blob/master/The%20Clean%20Coder%20A%20Code%20of%20Conduct%20for%20Professional%20Programmers.pdf)
 
 __Wednesday__  
-* build-time diagrams & dependency injection  
+* build-time diagrams & dependency injection 
+  * [mvclh calc to study](https://github.com/elewa-academy/mvclh-calc)   
 * JS meetup in the evening  
 
 __Thursday__  
