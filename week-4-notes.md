@@ -6,9 +6,10 @@ __Monday & Tuesday__
 * objects  
     * [trace-blocking them](https://repl.it/@colevandersWands/trace-blocking-objects)  
     * [programming paradigms](https://github.com/elewa-academy/programming-paradigms)
-    * CRUD model objects  
+    * [CRUD model objects](https://repl.it/@colevandersWands/crud-app-object)  
     * [video code-along](https://github.com/elewa-academy/progressive-bank-objects)  
-    * [progressive bank](https://github.com/elewa-academy/progressive-bank-objects)  
+    * [progressive bank](https://github.com/elewa-academy/progressive-bank-objects) 
+    * [more examples](https://gist.github.com/colevandersWands/cc8097b59102042a878bdc9b6df89012)   
     * in-class exercise: [clean-calc](https://github.com/elewa-academy/separation-of-concerns)  
 * [mvc-lh](https://github.com/elewa-academy/mvc-lh), and more practice
     * [code, specs, refactor](https://github.com/elewa-academy/code-spec-refactor)
