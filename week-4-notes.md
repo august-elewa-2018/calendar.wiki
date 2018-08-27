@@ -10,6 +10,8 @@ __Monday & Tuesday__
     * [video code-along](https://github.com/elewa-academy/progressive-bank-objects)  
     * [progressive bank](https://github.com/elewa-academy/progressive-bank-objects)  
     * in-class exercise: [clean-calc](https://github.com/elewa-academy/separation-of-concerns)  
-* [mvc-lh](https://github.com/elewa-academy/mvc-lh)  
-    * for refactoring Practical JavaScript   
+* [mvc-lh](https://github.com/elewa-academy/mvc-lh), and more practice
+    * [code, specs, refactor](https://github.com/elewa-academy/code-spec-refactor)
+    * refactor Practical JavaScript   
+    * [simple list](https://github.com/elewa-academy/list-refactor-codealong)
 * introduce pull requests & challenges
