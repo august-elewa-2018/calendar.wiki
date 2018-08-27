@@ -1,4 +1,6 @@
-__Monday__
+[class review repo](https://github.com/august-elewa-2018/shared-reference/tree/master)
+
+__Monday & Tuesday__
 * [programmer's oath](https://github.com/elewa-academy/programmers-oath-template)
 * [ultra-practical javascript](https://github.com/elewa-academy/ultra-practical-javascript/blob/master/README.md)  
 * objects  
