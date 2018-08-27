@@ -3,6 +3,7 @@
 __Monday & Tuesday__
 * [programmer's oath](https://github.com/elewa-academy/programmers-oath-template)
 * [ultra-practical javascript](https://github.com/elewa-academy/ultra-practical-javascript/blob/master/README.md)  
+    * [trace-blocks from this tutorial](https://repl.it/@colevandersWands/watch-and-code-trace-blocks)
 * objects  
     * [trace-blocking them](https://repl.it/@colevandersWands/trace-blocking-objects)  
     * [programming paradigms](https://github.com/elewa-academy/programming-paradigms)
