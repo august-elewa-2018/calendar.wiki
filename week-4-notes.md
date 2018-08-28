@@ -48,6 +48,8 @@ __Wednesday__
     * "test the smallest bits, and the largest bits."  
     * [minimal testing libraries](https://github.com/elewa-academy/minimal-testing-libraries)  
     * [coooool](http://www.tddfellow.com/blog/2016/07/15/build-your-own-testing-framework/)  
+* introduce pull requests & challenges
+    * [pr's and merging](https://github.com/elewa-academy/pull-requesting-and-merging)  
 * JS meetup in the evening  
 
 __Thursday__  
