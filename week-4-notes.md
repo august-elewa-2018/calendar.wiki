@@ -29,8 +29,18 @@ __Monday & Tuesday__
     * [a calc on pytut](https://github.com/elewa-academy/mvclh-calc-pytut/)
 * introduce pull requests & challenges
     * [pr's and merging](https://github.com/elewa-academy/pull-requesting-and-merging)  
-* [TDD](https://github.com/elewa-academy/tdd/tree/master) - (exercises coming soon)    
-
+* Practice for Prachi  
+    * [TDD](https://github.com/elewa-academy/tdd/tree/master) - (exercises coming soon)    
+        * [es6 challenges](http://es6katas.org).  Recommended:
+            * Rest & Spread  
+            * Destructuring  
+            * String  
+            * Template Strings 
+            * Object Literals    
+        * [a challenge from me](https://github.com/elewa-academy/tdd/tree/master)
+    * [Codewars](https://www.codewars.com) 
+        * more fun, less structured    
+    * and of course write README's for each one.  If you like I can give you templates
 
 __Wednesday__  
 * app/component architecture:
@@ -40,7 +50,8 @@ __Wednesday__
     * [calc to study](https://github.com/elewa-academy/mvclh-calc) - with tests  
 * testing modules & apps:  
     * "test the smallest bits, and the largest bits."  
-    * [minimal testing libraries](https://github.com/elewa-academy/minimal-testing-libraries) 
+    * [minimal testing libraries](https://github.com/elewa-academy/minimal-testing-libraries)  
+    * [coooool](http://www.tddfellow.com/blog/2016/07/15/build-your-own-testing-framework/)  
 * JS meetup in the evening  
 
 __Thursday__  
