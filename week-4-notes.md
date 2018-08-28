@@ -30,7 +30,7 @@ __Monday & Tuesday__
 * introduce pull requests & challenges
     * [pr's and merging](https://github.com/elewa-academy/pull-requesting-and-merging)  
 * Practice for Prachi  
-    * [TDD](https://github.com/elewa-academy/tdd/tree/master) - (exercises coming soon)    
+    * [TDD](https://github.com/elewa-academy/tdd/tree/master)  
         * [es6 challenges](http://es6katas.org).  Recommended:
             * Rest & Spread  
             * Destructuring  
