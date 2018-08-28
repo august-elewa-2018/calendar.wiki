@@ -29,6 +29,7 @@ __Monday & Tuesday__
     * [a calc on pytut](https://github.com/elewa-academy/mvclh-calc-pytut/)
 * introduce pull requests & challenges
     * [pr's and merging](https://github.com/elewa-academy/pull-requesting-and-merging)  
+* [TDD](https://github.com/elewa-academy/tdd/tree/master) - (exercises coming soon)    
 
 
 __Wednesday__  
