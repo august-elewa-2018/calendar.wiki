@@ -44,11 +44,6 @@ __Monday & Tuesday__
 
 __Wednesday__  
 * [expansions 2.0](https://github.com/colevandersWands/new-expansions)
-* app/component architecture:
-    * build-time diagrams & dependency injection 
-    * [cross-environment-app](https://github.com/elewa-academy/app-component-cross-environment)  
-    * [modular logic](https://github.com/elewa-academy/app-component-modular-logic)
-    * [calc to study](https://github.com/elewa-academy/mvclh-calc) - with tests  
 * testing modules & apps:  
     * "test the smallest bits, and the largest bits."  
     * [minimal testing libraries](https://github.com/elewa-academy/minimal-testing-libraries)  
@@ -56,9 +51,14 @@ __Wednesday__
 * JS meetup in the evening  
 
 __Thursday__  
-* Data Science workshop in the evening    
-  
-__Friday__  
 * reverse-engineering  
     * [this code](https://github.com/elewa-academy/minimal-testing-libraries/tree/master/example-from-class)  
     * as used in [this file](https://github.com/elewa-academy/app-component-calc/blob/master/apps/cleancalc-with-tests/test-cleancalc.js)  
+* Data Science workshop in the evening    
+  
+__Friday__  
+* app/component architecture:
+    * build-time diagrams & dependency injection 
+    * [cross-environment-app](https://github.com/elewa-academy/app-component-cross-environment)  
+    * [modular logic](https://github.com/elewa-academy/app-component-modular-logic)
+    * [calc to study](https://github.com/elewa-academy/mvclh-calc) - with tests  
