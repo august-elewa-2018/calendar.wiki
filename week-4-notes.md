@@ -43,6 +43,7 @@ __Monday & Tuesday__
     * and of course write README's for each one.  If you like I can give you templates
 
 __Wednesday__  
+* [expansions 2.0](https://github.com/colevandersWands/new-expansions)
 * app/component architecture:
     * build-time diagrams & dependency injection 
     * [cross-environment-app](https://github.com/elewa-academy/app-component-cross-environment)  
