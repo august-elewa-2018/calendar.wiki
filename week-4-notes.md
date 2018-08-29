@@ -52,7 +52,7 @@ __Wednesday__
     * [objects vs functions](https://github.com/elewa-academy/Modular-Design/tree/master/04-testing-modules)  
     * [mocks, stubs, spies: testing objects](https://gaboesquivel.com/blog/2014/unit-testing-mocks-stubs-and-spies/)  
     * [pure functions, easy testing](https://github.com/foundersandcoders/ws-pure-functions-easy-testing)  
-* codewars are cool  
+* [dependency injection](https://elewa-academy.github.io/Modular-Design/03-dependency-injection/)  
 * introduce pull requests & challenges
     * [pr's and merging](https://github.com/elewa-academy/pull-requesting-and-merging)  
 * JS meetup in the evening  
