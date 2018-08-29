@@ -55,6 +55,11 @@ __Wednesday__
 * [dependency injection](https://elewa-academy.github.io/Modular-Design/03-dependency-injection/)  
 * introduce pull requests & challenges
     * [pr's and merging](https://github.com/elewa-academy/pull-requesting-and-merging)  
+* app/component architecture:
+    * build-time diagrams & dependency injection 
+    * [cross-environment-app](https://github.com/elewa-academy/app-component-cross-environment)  
+    * [modular logic](https://github.com/elewa-academy/app-component-modular-logic)
+    * [calc to study](https://github.com/elewa-academy/mvclh-calc) - with tests  
 * JS meetup in the evening  
 
 __Thursday__  
