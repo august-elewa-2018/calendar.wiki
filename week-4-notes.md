@@ -50,6 +50,8 @@ __Wednesday__
     * [coooool](http://www.tddfellow.com/blog/2016/07/15/build-your-own-testing-framework/)  
     * [is-thirteen](https://github.com/jezen/is-thirteen): [y-combinator](https://news.ycombinator.com/item?id=11378103), [reddit](https://www.reddit.com/r/programming/comments/87pav8/isthirteen_npm_package_to_check_if_a_number_is/)   
     * [objects vs functions](https://github.com/elewa-academy/Modular-Design/tree/master/04-testing-modules)  
+    * [mocks, stubs, spies: testing objects](https://gaboesquivel.com/blog/2014/unit-testing-mocks-stubs-and-spies/)  
+    * [pure functions, easy testing](https://github.com/foundersandcoders/ws-pure-functions-easy-testing)  
 * codewars are cool  
 * introduce pull requests & challenges
     * [pr's and merging](https://github.com/elewa-academy/pull-requesting-and-merging)  
