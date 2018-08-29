@@ -60,6 +60,7 @@ __Wednesday__
     * [cross-environment-app](https://github.com/elewa-academy/app-component-cross-environment)  
     * [modular logic](https://github.com/elewa-academy/app-component-modular-logic)
     * [calc to study](https://github.com/elewa-academy/mvclh-calc) - with tests  
+    * [analyzing app life-cycle](https://github.com/elewa-student/Analyzing-Architecture) - src-time, build-time, run-time  
 * JS meetup in the evening  
 
 __Thursday__  
