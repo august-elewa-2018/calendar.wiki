@@ -27,11 +27,7 @@
 </details>  
 <details>  
   <summary><a href="./06-0-readme">Week 6</summary>  
-  <a href="./06-1-monday">- monday</a>    <br>  
-  <a href="./06-2-tuesday">- tuesday</a>    <br>  
-  <a href="./06-3-wednesday">- wednesday</a>    <br>  
-  <a href="./06-4-thursday">- thursday</a>    <br>  
-  <a href="./06-5-friday">- friday</a>    <br>  
+  <a href="./week-6-notes">- notes</a>    <br>  
 </details>  
 <details>  
   <summary><a href="./07-0-readme">Week 7</summary>  
