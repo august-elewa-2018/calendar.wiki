@@ -1,1 +1,1 @@
-collaboration
+app/component & collaboration
