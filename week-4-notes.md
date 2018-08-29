@@ -65,4 +65,6 @@ __Thursday__
 * Data Science workshop in the evening    
   
 __Friday__  
-* nothing new
+* code reviews  
+    * [old project](https://elewa-academy.github.io/Fundamentals/03-the-buddy-system/)  
+    * a cool lesson plan, just you wait
