@@ -65,7 +65,6 @@ __Wednesday__
 * JS meetup in the evening  
 
 __Thursday__  
-* repo-izing practical javascript  
 * [reverse-engineering](https://github.com/elewa-academy/reverse-engineering/tree/master)  
     * [this code](https://github.com/elewa-academy/minimal-testing-libraries/tree/master/example-from-class)  
     * as used in [this file](https://github.com/elewa-academy/app-component-calc/blob/master/apps/cleancalc-with-tests/test-cleancalc.js)  
@@ -77,6 +76,9 @@ __Thursday__
 * Data Science workshop in the evening    
   
 __Friday__  
+* repo-izing practical javascript  
+    * [tdd mvclh todo](https://github.com/elewa-academy/planning-todo-list-mvclh/tree/master)    
+    * [ultra-practical javascript](https://github.com/elewa-academy/ultra-practical-javascript/blob/master/README.md)  
 * code reviews  
     * [old project](https://elewa-academy.github.io/Fundamentals/03-the-buddy-system/)  
     * a cool lesson plan, just you wait
