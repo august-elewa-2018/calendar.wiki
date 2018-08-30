@@ -71,7 +71,9 @@ __Thursday__
     * as used in [this file](https://github.com/elewa-academy/app-component-calc/blob/master/apps/cleancalc-with-tests/test-cleancalc.js)  
     * [starter code](https://repl.it/@colevandersWands/reverse-engineer-test-library)  
     * [when understanding means re-writing](https://blog.codinghorror.com/when-understanding-means-rewriting/)  
-* [tdd mvclh todo](https://github.com/elewa-academy/planning-todo-list-mvclh/tree/master)  
+* practice  
+    * [tdd mvclh todo](https://github.com/elewa-academy/planning-todo-list-mvclh/tree/master)  
+    * [calc](https://github.com/elewa-academy/planning-calc-mvclh/tree/master)  
 * Data Science workshop in the evening    
   
 __Friday__  
