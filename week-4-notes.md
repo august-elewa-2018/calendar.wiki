@@ -74,6 +74,7 @@ __Thursday__
     * [tdd mvclh todo](https://github.com/elewa-academy/planning-todo-list-mvclh/tree/master)  
         * V2: refactor it to use [this model object](https://repl.it/@colevandersWands/crud-app-object)  
     * [calc](https://github.com/elewa-academy/planning-calc-mvclh/tree/master)  
+    * refactor these MVC-LH's into [App/Component architecture](https://github.com/elewa-academy/app-component-cross-environment)  
 * Data Science workshop in the evening    
   
 __Friday__  
