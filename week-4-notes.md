@@ -66,10 +66,11 @@ __Wednesday__
 
 __Thursday__  
 * repo-izing practical javascript  
-* reverse-engineering  
+* [reverse-engineering](https://github.com/elewa-academy/reverse-engineering/tree/master)  
     * [this code](https://github.com/elewa-academy/minimal-testing-libraries/tree/master/example-from-class)  
     * as used in [this file](https://github.com/elewa-academy/app-component-calc/blob/master/apps/cleancalc-with-tests/test-cleancalc.js)  
     * [starter code](https://repl.it/@colevandersWands/reverse-engineer-test-library)  
+    * [when understanding means re-writing](https://blog.codinghorror.com/when-understanding-means-rewriting/)  
 * [tdd mvclh todo](https://github.com/elewa-academy/planning-todo-list-mvclh/tree/master)  
 * Data Science workshop in the evening    
   
