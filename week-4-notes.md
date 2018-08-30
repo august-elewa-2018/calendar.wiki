@@ -77,7 +77,8 @@ __Thursday__
     * refactor these MVC-LH's into [App/Component architecture](https://github.com/elewa-academy/app-component-cross-environment)  
     * [ludo do this](https://github.com/elewa-academy/code-spec-refactor).  
         * then write a planning table for it's user stories and make it MVC-LH  
-* [rubber duck debugging](https://rubberduckdebugging.com)  
+* [rubber duck debugging](https://rubberduckdebugging.com)
+* [Rubber Duck Adventure](https://www.youtube.com/watch?v=f5d8pVg3Qtg)  
 * Data Science workshop in the evening    
   
 __Friday__  
