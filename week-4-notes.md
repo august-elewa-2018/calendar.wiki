@@ -76,7 +76,7 @@ __Thursday__
 * Data Science workshop in the evening    
   
 __Friday__  
-* repo-izing practical javascript  
+* repo-izing
     * [tdd mvclh todo](https://github.com/elewa-academy/planning-todo-list-mvclh/tree/master)    
     * [ultra-practical javascript](https://github.com/elewa-academy/ultra-practical-javascript/blob/master/README.md)  
 * code reviews  
