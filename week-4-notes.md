@@ -72,6 +72,7 @@ __Thursday__
     * [when understanding means re-writing](https://blog.codinghorror.com/when-understanding-means-rewriting/)  
 * practice  
     * [tdd mvclh todo](https://github.com/elewa-academy/planning-todo-list-mvclh/tree/master)  
+        * V2: refactor it to use [this model object](https://repl.it/@colevandersWands/crud-app-object)  
     * [calc](https://github.com/elewa-academy/planning-calc-mvclh/tree/master)  
 * Data Science workshop in the evening    
   
