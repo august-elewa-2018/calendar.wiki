@@ -19,11 +19,7 @@
 </details>  
 <details>  
   <summary><a href="./05-0-readme">Week 5</summary>  
-  <a href="./05-1-monday">- monday</a>    <br>  
-  <a href="./05-2-tuesday">- tuesday</a>    <br>  
-  <a href="./05-3-wednesday">- wednesday</a>    <br>  
-  <a href="./05-4-thursday">- thursday</a>    <br>  
-  <a href="./05-5-friday">- friday</a>    <br>  
+  <a href="./week-5-notes">- notes</a>    <br>  
 </details>  
 <details>  
   <summary><a href="./06-0-readme">Week 6</summary>  
