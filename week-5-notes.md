@@ -44,4 +44,5 @@ __Assorted Things to Cover__
     * [ultra-practical javascript](https://github.com/elewa-academy/ultra-practical-javascript/blob/master/README.md)  
 * code reviews  
     * [old project](https://elewa-academy.github.io/Fundamentals/03-the-buddy-system/)  
-    * a cool lesson plan, just you wait
+    * a cool lesson plan, just you wait  
+* [trace-block nested function calls](https://repl.it/@colevandersWands/trace-block-nested-function-calls)  
