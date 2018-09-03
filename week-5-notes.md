@@ -7,7 +7,7 @@ __All Week__
 * Algorithm Apps
 * [computer science distilled](https://code.energy/wp-content/uploads/computer-science-distilled-sample.pdf):
 * [if hemingway wrote javascript](https://elewa-academy.github.io/if-hemingway-wrote-js/)  
-    * [like loads](https://github.com/elewa-academy/reading-padStart)  
+    * [like loadash](https://github.com/elewa-academy/reading-padStart)  
 * [data structures](https://github.com/elewa-academy/data-structures) - optional challenge 
  
 __Assorted Things to Cover__
@@ -22,7 +22,7 @@ __Assorted Things to Cover__
 * the roles of variables  
 * [recursion](https://github.com/elewa-academy/recursion)  
 * testing reference types  
-    * [basic real.it](https://repl.it/@colevandersWands/basic-array-testing)  
+    * [basic repl.it](https://repl.it/@colevandersWands/basic-array-testing)  
     * [proclaim](https://github.com/rowanmanning/proclaim)  
     * [helpful article](https://gomakethings.com/check-if-two-arrays-or-objects-are-equal-with-javascript)  
     * [lodash](https://lodash.com)  
