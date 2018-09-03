@@ -3,5 +3,29 @@ newest-bestest expansions
 * [template](https://repl.it/@colevandersWands/expansions-template)  
 * [example](https://repl.it/@colevandersWands/strict-or-loose-expansion)  
   
-__Monday__  
-* project overview
+__All Week__  
+* Algorithm Apps
+* [computer science distilled](https://code.energy/wp-content/uploads/computer-science-distilled-sample.pdf):
+* [if hemingway wrote javascript](https://elewa-academy.github.io/if-hemingway-wrote-js/)
+* [data structures](https://github.com/elewa-academy/data-structures) - optional challenge 
+ 
+__Assorted Things to Cover__
+* CRUD model objects
+    * [basic](https://repl.it/@colevandersWands/crud-app-object)  
+    * [with 'bind'](https://gist.github.com/colevandersWands/93f774a0f3547a8bff74e3475f2f468c)  
+    * [experimental](https://gist.github.com/colevandersWands/4b5c214ef0635008a9e2773d95427c91)  
+* introduce pull requests & challenges
+    * [pr's and merging](https://github.com/elewa-academy/pull-requesting-and-merging)  
+* app/component architecture:
+    * build-time diagrams & dependency injection 
+    * [cross-environment-app](https://github.com/elewa-academy/app-component-cross-environment)  
+    * [modular logic](https://github.com/elewa-academy/app-component-modular-logic)
+    * [calc to study](https://github.com/elewa-academy/mvclh-calc) - with tests  
+    * [dependency injection](https://github.com/elewa-academy/dependency-injection)  
+    * [analyzing app life-cycle](https://github.com/elewa-student/Analyzing-Architecture) - src-time, build-time, run-time  
+* repo-izing
+    * [tdd mvclh todo](https://github.com/elewa-academy/planning-todo-list-mvclh/tree/master)    
+    * [ultra-practical javascript](https://github.com/elewa-academy/ultra-practical-javascript/blob/master/README.md)  
+* code reviews  
+    * [old project](https://elewa-academy.github.io/Fundamentals/03-the-buddy-system/)  
+    * a cool lesson plan, just you wait
