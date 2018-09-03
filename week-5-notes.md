@@ -42,6 +42,7 @@ __Assorted Things to Cover__
 * browser vs node   
     * require vs src  
     * other nifties  
+* throwing errors  
 * repo-izing
     * [tdd mvclh todo](https://github.com/elewa-academy/planning-todo-list-mvclh/tree/master)    
     * [ultra-practical javascript](https://github.com/elewa-academy/ultra-practical-javascript/blob/master/README.md)  
