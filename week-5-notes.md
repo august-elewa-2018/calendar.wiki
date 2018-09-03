@@ -6,7 +6,8 @@ newest-bestest expansions
 __All Week__  
 * Algorithm Apps
 * [computer science distilled](https://code.energy/wp-content/uploads/computer-science-distilled-sample.pdf):
-* [if hemingway wrote javascript](https://elewa-academy.github.io/if-hemingway-wrote-js/)
+* [if hemingway wrote javascript](https://elewa-academy.github.io/if-hemingway-wrote-js/)  
+    * [like loads](https://github.com/elewa-academy/reading-padStart)  
 * [data structures](https://github.com/elewa-academy/data-structures) - optional challenge 
  
 __Assorted Things to Cover__
