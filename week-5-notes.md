@@ -11,6 +11,10 @@ __All Week__
  
 __Assorted Things to Cover__
 * CRUD model objects
+    * [Inheritance Design Patterns](https://github.com/elewa-academy/inheritance-design-patterns) - start here  
+        * [object literals](https://github.com/elewa-academy/programming-paradigms/blob/master/oop-object-literals.md)
+        * [factories & composition](https://github.com/elewa-academy/programming-paradigms/blob/master/oop-factories.md)  
+        * [classical pattern](https://github.com/elewa-academy/programming-paradigms/blob/master/oop-classical.md)  
     * [basic](https://repl.it/@colevandersWands/crud-app-object)  
     * [with 'bind'](https://gist.github.com/colevandersWands/93f774a0f3547a8bff74e3475f2f468c)  
     * [experimental](https://gist.github.com/colevandersWands/4b5c214ef0635008a9e2773d95427c91)  
