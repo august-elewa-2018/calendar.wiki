@@ -19,7 +19,7 @@ __Assorted Things to Cover__
     * [basic](https://repl.it/@colevandersWands/crud-app-object)  
     * [with 'bind'](https://gist.github.com/colevandersWands/93f774a0f3547a8bff74e3475f2f468c)  
     * [experimental](https://gist.github.com/colevandersWands/4b5c214ef0635008a9e2773d95427c91)  
-* the roles of variables  
+* [the roles of variables](http://saja.kapsi.fi/var_roles/)  
 * [recursion](https://github.com/elewa-academy/recursion)  
 * testing reference types  
     * [basic repl.it](https://repl.it/@colevandersWands/basic-array-testing)  
