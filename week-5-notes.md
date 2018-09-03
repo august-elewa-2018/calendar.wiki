@@ -20,6 +20,7 @@ __Assorted Things to Cover__
     * [with 'bind'](https://gist.github.com/colevandersWands/93f774a0f3547a8bff74e3475f2f468c)  
     * [experimental](https://gist.github.com/colevandersWands/4b5c214ef0635008a9e2773d95427c91)  
 * the roles of variables  
+* [recursion](https://github.com/elewa-academy/recursion)  
 * testing reference types
     * [proclaim](https://github.com/rowanmanning/proclaim)  
     * [helpful article](https://gomakethings.com/check-if-two-arrays-or-objects-are-equal-with-javascript)  
