@@ -18,6 +18,10 @@ __Assorted Things to Cover__
     * [basic](https://repl.it/@colevandersWands/crud-app-object)  
     * [with 'bind'](https://gist.github.com/colevandersWands/93f774a0f3547a8bff74e3475f2f468c)  
     * [experimental](https://gist.github.com/colevandersWands/4b5c214ef0635008a9e2773d95427c91)  
+* bundling for browsers  
+    * you're studying and creating solutions for Node with 'export' statements
+    * learn how to bundle that Node code to deploy for the browser  
+    * your code will be developed for node, and deployed for the browser  
 * introduce pull requests & challenges
     * [pr's and merging](https://github.com/elewa-academy/pull-requesting-and-merging)  
 * app/component architecture:
