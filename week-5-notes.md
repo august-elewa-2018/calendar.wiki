@@ -36,6 +36,9 @@ __Assorted Things to Cover__
     * [calc to study](https://github.com/elewa-academy/mvclh-calc) - with tests  
     * [dependency injection](https://github.com/elewa-academy/dependency-injection)  
     * [analyzing app life-cycle](https://github.com/elewa-student/Analyzing-Architecture) - src-time, build-time, run-time  
+* browser vs node   
+    * require vs src  
+    * other nifties  
 * repo-izing
     * [tdd mvclh todo](https://github.com/elewa-academy/planning-todo-list-mvclh/tree/master)    
     * [ultra-practical javascript](https://github.com/elewa-academy/ultra-practical-javascript/blob/master/README.md)  
