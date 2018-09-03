@@ -19,6 +19,10 @@ __Assorted Things to Cover__
     * [with 'bind'](https://gist.github.com/colevandersWands/93f774a0f3547a8bff74e3475f2f468c)  
     * [experimental](https://gist.github.com/colevandersWands/4b5c214ef0635008a9e2773d95427c91)  
 * the roles of variables  
+* testing reference types
+    * [proclaim](https://github.com/rowanmanning/proclaim)  
+    * [helpful article](https://gomakethings.com/check-if-two-arrays-or-objects-are-equal-with-javascript)  
+    * [lodash](https://lodash.com)  
 * bundling for browsers  
     * you're studying and creating solutions for Node with 'export' statements
     * learn how to bundle that Node code to deploy for the browser  
