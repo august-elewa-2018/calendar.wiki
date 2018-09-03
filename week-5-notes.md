@@ -21,7 +21,8 @@ __Assorted Things to Cover__
     * [experimental](https://gist.github.com/colevandersWands/4b5c214ef0635008a9e2773d95427c91)  
 * the roles of variables  
 * [recursion](https://github.com/elewa-academy/recursion)  
-* testing reference types
+* testing reference types  
+    * [basic real.it](https://repl.it/@colevandersWands/basic-array-testing)  
     * [proclaim](https://github.com/rowanmanning/proclaim)  
     * [helpful article](https://gomakethings.com/check-if-two-arrays-or-objects-are-equal-with-javascript)  
     * [lodash](https://lodash.com)  
