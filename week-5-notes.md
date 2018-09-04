@@ -1,3 +1,6 @@
+By Implicit Popular Demand:
+* CodeWars
+
 newest-bestest expansions  
 * good for quick coding practice  
 * [template](https://repl.it/@colevandersWands/expansions-template)  
