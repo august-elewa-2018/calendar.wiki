@@ -42,7 +42,11 @@ __Assorted Things to Cover__
 * browser vs node   
     * require vs src  
     * other nifties  
-* error handling
+* error handling  
+    * [great & thorough](https://www.joyent.com/node-js/production/design/errors)  
+    * [design patterns](https://dev.to/aershov24/nodejs-error-handling-demystified-2nbo)  
+    * [with promises](https://medium.com/front-end-hacking/error-handling-in-node-javascript-suck-unless-you-know-this-2018-aa0a14cfdd9d)  
+   * [advanceder](https://www.loggly.com/blog/node-js-error-handling/)  
 * throwing errors  
 * repo-izing
     * [tdd mvclh todo](https://github.com/elewa-academy/planning-todo-list-mvclh/tree/master)    
