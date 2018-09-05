@@ -1,7 +1,17 @@
 👽Evan!!! look at [this](https://repl.it/@Joaoviana/EnragedPushyArchive)
 
 By Implicit Popular Demand:
-* CodeWars
+* CodeWars: [analysis template](https://repl.it/@colevandersWands/codewars-light-analysis), [solution template](https://repl.it/@colevandersWands/codewars-light-solution)  
+* Simple Elevator:  
+    * Petromoldovan: [analyzed](https://repl.it/@colevandersWands/simple-elevator-petromoldovan), [mvc-lh](https://repl.it/@colevandersWands/simple-elevator-petromoldovan-mvclh), [own solution](https://repl.it/@colevandersWands/simple-elevator-built-solution)  
+    * [sevenfun](https://repl.it/@colevandersWands/simple-elevator-sevenfun)  
+    * [rsnagata](https://repl.it/@colevandersWands/simple-elevator-rsnagata)  
+    * [powerpunkt](https://repl.it/@colevandersWands/simple-elevator-powerpunkt)  
+    * [colevanderswands (2)](https://repl.it/@colevandersWands/simple-elevator-colevanderswands-2)  
+    * [colevanderswands (1)](https://repl.it/@colevandersWands/simple-elevator-colevanderswands-1)  
+    * [write-up from last class](https://github.com/elewa-student/simple-elevator)  
+    * [oop vs fp](https://gist.github.com/colevandersWands/0ecf1b70b0f9641f49e5500356dfe5b4)  
+    
 
 newest-bestest expansions  
 * good for quick coding practice  
