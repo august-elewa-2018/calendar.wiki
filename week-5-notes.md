@@ -92,3 +92,4 @@ __joao homework__
     * [great & thorough](https://www.joyent.com/node-js/production/design/errors)  
     * [design patterns](https://dev.to/aershov24/nodejs-error-handling-demystified-2nbo)  
 * [stateless ui components](https://github.com/colevandersWands/tedx-recommendations)  
+* [simulated dom components](https://repl.it/@colevandersWands/simulated-dom-component)  
