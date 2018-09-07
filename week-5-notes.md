@@ -81,4 +81,6 @@ __Assorted Things to Cover__
 __joao homework__
 * [callbacks](https://github.com/elewa-academy/callbacks)  
 * [inheritance design patterns](https://github.com/elewa-academy/inheritance-design-patterns)  
-* [examples to study](https://github.com/elewa-academy/mvclh-sync-async)  
+* examples to study
+    * [sync vs async](https://github.com/elewa-academy/mvclh-sync-async)  
+    * [app/component & build scripts](https://github.com/elewa-academy/app-component-calc)  
