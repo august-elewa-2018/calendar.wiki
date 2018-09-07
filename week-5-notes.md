@@ -73,7 +73,7 @@ __Assorted Things to Cover__
 * [trace-block nested function calls](https://repl.it/@colevandersWands/trace-block-nested-function-calls)  
 
 🌈todo-list mvclh 1st step with handler 
-[Joao](https://repl.it/@Joaoviana/Dull-SadConferences)
+[Joao](https://repl.it/@Joaoviana/Dull-SadConferences)  
 [Devendra] (https://github.com/devendrk/Todos_mvc-LH)
 
 [Prachi](https://repl.it/@prachimehta1214/FoolhardyLightgrayQuarks)
