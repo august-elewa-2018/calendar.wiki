@@ -25,7 +25,8 @@ __All Week__
     * [like loadash](https://github.com/elewa-academy/reading-padStart)  
 * [data structures](https://github.com/elewa-academy/data-structures) - optional challenge 
  
-__Assorted Things to Cover__
+__Assorted Things to Cover__  
+* [user-centerd development](https://github.com/elewa-academy/User-Centered-Template)  
 * CRUD model objects
     * [Inheritance Design Patterns](https://github.com/elewa-academy/inheritance-design-patterns) - start here  
         * [object literals](https://github.com/elewa-academy/programming-paradigms/blob/master/oop-object-literals.md)
