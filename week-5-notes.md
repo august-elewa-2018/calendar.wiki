@@ -73,23 +73,5 @@ __Assorted Things to Cover__
 * [trace-block nested function calls](https://repl.it/@colevandersWands/trace-block-nested-function-calls)  
 * [callbacks](https://github.com/elewa-academy/callbacks)  
 
-```js
-var handler = {
-    done: function() {
-        console.log("Done Button Clicked")
-    },
-    add: function() {
-        var addInputText = document.getElementById("addInputText");
-        console.log(`Item added to list: "${addInputText.value}"`);
-    },
-    delete: function() {
-        var item1 = document.getElementById("list-item-one");
-        console.log(`" ${item1.textContent}" -> item list deleted!`);
-    },
-    delete_all: function() {
-        console.log('All Items Deleted!')
-    }
-
-
-};
-```
+🌈todo-list mvclh 1st step with handler 
+[Joao](https://repl.it/@Joaoviana/Dull-SadConferences)
