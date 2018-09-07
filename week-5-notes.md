@@ -79,7 +79,9 @@ __Assorted Things to Cover__
 [Prachi](https://repl.it/@prachimehta1214/FoolhardyLightgrayQuarks)
 
 __joao homework__  
-* build asynchronous, error-handling, inheriting model objects  
+* build asynchronous, error-handling, inheriting model objects 
+    * [starbook](https://github.com/elewa-academy/starbook) 
+    * [data modeling](https://github.com/elewa-academy/data-modeling)   
 * [callbacks](https://github.com/elewa-academy/callbacks)  
 * [inheritance design patterns](https://github.com/elewa-academy/inheritance-design-patterns)  
 * examples to study
