@@ -71,10 +71,14 @@ __Assorted Things to Cover__
     * [old project](https://elewa-academy.github.io/Fundamentals/03-the-buddy-system/)  
     * a cool lesson plan, just you wait  
 * [trace-block nested function calls](https://repl.it/@colevandersWands/trace-block-nested-function-calls)  
-* [callbacks](https://github.com/elewa-academy/callbacks)  
 
 🌈todo-list mvclh 1st step with handler 
 [Joao](https://repl.it/@Joaoviana/Dull-SadConferences)
 [Devendra] (https://github.com/devendrk/Todos_mvc-LH)
 
 [Prachi](https://repl.it/@prachimehta1214/FoolhardyLightgrayQuarks)
+
+__joao homework__
+* [callbacks](https://github.com/elewa-academy/callbacks)  
+* [inheritance design patterns](https://github.com/elewa-academy/inheritance-design-patterns)  
+* [examples to study](https://github.com/elewa-academy/mvclh-sync-async)  
