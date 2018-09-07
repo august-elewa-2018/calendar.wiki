@@ -70,3 +70,4 @@ __Assorted Things to Cover__
     * [old project](https://elewa-academy.github.io/Fundamentals/03-the-buddy-system/)  
     * a cool lesson plan, just you wait  
 * [trace-block nested function calls](https://repl.it/@colevandersWands/trace-block-nested-function-calls)  
+* [callbacks](https://github.com/elewa-academy/callbacks)  
