@@ -94,4 +94,8 @@ __joao homework__
 * DOM components    
     * [stateless ui components](https://github.com/colevandersWands/tedx-recommendations)  
     * [simulated dom components](https://repl.it/@colevandersWands/simulated-dom-component)  
-    * [article](https://medium.com/bunnyllc/vanilla-js-components-8d20c58b69f4)
+    * [article](https://medium.com/bunnyllc/vanilla-js-components-8d20c58b69f4)  
+* frontend apps 101  
+    * [state & components](https://github.com/elewa-academy/portfolio-facelift)  
+    * [build scripts](https://github.com/elewa-academy/building-and-bunding-scripts)  
+    * [be youtube](https://github.com/elewa-academy/be-youtube)  
