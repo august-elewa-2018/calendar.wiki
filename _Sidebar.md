@@ -22,39 +22,18 @@
   <a href="./week-5-notes">- notes</a>    <br>  
 </details>  
 <details>  
-  <summary><a href="./06-0-readme">Week 6</summary>  
-  <a href="./week-6-notes">- notes</a>    <br>  
+  <summary><a href="./week-6-notes">Week 6</summary>  
 </details>  
 <details>  
-  <summary><a href="./07-0-readme">Week 7</summary>  
-  <a href="./07-1-monday">- monday</a>    <br>  
-  <a href="./07-2-tuesday">- tuesday</a>    <br>  
-  <a href="./07-3-wednesday">- wednesday</a>    <br>  
-  <a href="./07-4-thursday">- thursday</a>    <br>  
-  <a href="./07-5-friday">- friday</a>    <br>  
+  <summary><a href="./week-7-notes">Week 7</summary>  
+</details> 
+<details>  
+  <summary><a href="./week-8-notes">Week 8</summary>  
+</details> 
+<details>  
+  <summary><a href="./week-9-notes">Week 9</summary>  
 </details>  
 <details>  
-  <summary><a href="./08-0-readme">Week 8</summary>  
-  <a href="./08-1-monday">- monday</a>    <br>  
-  <a href="./08-2-tuesday">- tuesday</a>    <br>  
-  <a href="./08-3-wednesday">- wednesday</a>    <br>  
-  <a href="./08-4-thursday">- thursday</a>    <br>  
-  <a href="./08-5-friday">- friday</a>    <br>  
-</details>  
-<details>  
-  <summary><a href="./09-0-readme">Week 9</summary>  
-  <a href="./09-1-monday">- monday</a>    <br>  
-  <a href="./09-2-tuesday">- tuesday</a>    <br>  
-  <a href="./09-3-wednesday">- wednesday</a>    <br>  
-  <a href="./09-4-thursday">- thursday</a>    <br>  
-  <a href="./09-5-friday">- friday</a>    <br>  
-</details>  
-<details>  
-  <summary><a href="./10-0-readme">Week 10</summary>  
-  <a href="./10-1-monday">- monday</a>    <br>  
-  <a href="./10-2-tuesday">- tuesday</a>    <br>  
-  <a href="./10-3-wednesday">- wednesday</a>    <br>  
-  <a href="./10-4-thursday">- thursday</a>    <br>  
-  <a href="./10-5-friday">- friday</a>    <br>  
-</details>     
+  <summary><a href="./week-10-notes">Week 10</summary>  
+</details>    
 <a href="https://github.com/elewa-academy/General-Resources/wiki" target="_blank">general resources</a>  
