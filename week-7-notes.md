@@ -1,1 +1,1 @@
-express && backend || hyperapp && frontend
+reactive frontend apps: [hyperapp](https://github.com/jorgebucaran/hyperapp)  
