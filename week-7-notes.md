@@ -1,1 +1,1 @@
-express & backend || hyperapp & frontend
+express && backend || hyperapp && frontend
