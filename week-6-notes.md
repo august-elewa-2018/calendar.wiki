@@ -8,5 +8,6 @@ __joao's extra work__
 * [notes & calc api](https://github.com/elewa-academy/notes-and-calc-api)  
 * [crud fullstack](https://github.com/elewa-academy/crud-fullstack)  
 * [calc fullstack](https://github.com/elewa-academy/calc-fullstack)  
-* [environmental variables](https://github.com/elewa-academy/environmental-variables)
+* [environmental variables](https://github.com/elewa-academy/environmental-variables)  
+* [frontend state](https://github.com/elewa-academy/frontend-state)  
  
