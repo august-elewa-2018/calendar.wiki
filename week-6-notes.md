@@ -1,3 +1,3 @@
-app/component   
 collaboration  
-logging
+logging  
+practice & review
