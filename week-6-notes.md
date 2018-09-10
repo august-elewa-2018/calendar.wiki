@@ -9,5 +9,6 @@ __joao's extra work__
 * [crud fullstack](https://github.com/elewa-academy/crud-fullstack)  
 * [calc fullstack](https://github.com/elewa-academy/calc-fullstack)  
 * [environmental variables](https://github.com/elewa-academy/environmental-variables)  
-* [frontend state](https://github.com/elewa-academy/frontend-state)  
+* [frontend state](https://github.com/elewa-academy/frontend-state)    
+* [local modules](https://github.com/elewa-academy/local-modules)  
  
