@@ -11,4 +11,7 @@ __joao's extra work__
 * [environmental variables](https://github.com/elewa-academy/environmental-variables)  
 * [frontend state](https://github.com/elewa-academy/frontend-state)    
 * [local modules](https://github.com/elewa-academy/local-modules)  
-* [detached frontend for testing](https://github.com/elewa-academy/detached-frontend)  
+* testing apis:
+    * [httpie](https://httpie.org) - simple from command line  
+    * [postman](https://www.getpostman.com) - a whole desktop app    
+    * [detached frontend](https://github.com/elewa-academy/detached-frontend) - from browser console (must have cors)  
