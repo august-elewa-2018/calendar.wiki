@@ -1,4 +1,6 @@
 reactive frontend apps   
 * [hyperapp](https://github.com/jorgebucaran/hyperapp)  
-* app/component  
+    * state, virtual dom & actions
 * building & bundling  
+start express  
+
