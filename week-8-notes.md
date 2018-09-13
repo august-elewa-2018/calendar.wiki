@@ -1,5 +1,9 @@
 backend:  
-* services
+* app/component -> services
 * API's & express  
-* mongo/ose  
+* by hand JSON db -> mongo/ose  
 * async  
+  
+fullstack:
+* serving frontend app from backend  
+* building & bundling  
