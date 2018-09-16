@@ -1,7 +1,6 @@
 main objectives:  
 * reactive frontend apps with Hyperapp   
 * slowly start learning express for backends next week  
-  
 [Hyperapp](https://github.com/jorgebucaran/hyperapp):  
 * [self-tracing-hyperapp](https://github.com/elewa-academy/self-tracing-hyperapp) - we'll be using this version  
 * [starter replit](https://repl.it/@colevandersWands/hyperapp-starter) - basic project to modify    
