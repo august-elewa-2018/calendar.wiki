@@ -16,3 +16,6 @@ Helpful resources:
 * [typing practice](https://github.com/callum-oakley/type-the-tao-te-ching) - pretty cool  
 * [hypercraft](https://zaceno.github.io/hypercraft/) - advanceder tips     
 * [higher order f's & callbacks](https://github.com/elewa-academy/callbacks)   
+  
+context & trace blocking:  
+* [replit](https://repl.it/@colevandersWands/trace-blocking-objects)  
