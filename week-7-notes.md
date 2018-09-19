@@ -14,4 +14,5 @@ Helpful resources:
 * [simple todo](https://hyperstart.io/projects/95I5x2ZnFRyY)  
 * [slices](https://hyperstart.io/projects/9AHl5shQSYLm) - more advanced  
 * [typing practice](https://github.com/callum-oakley/type-the-tao-te-ching) - pretty cool  
-* [hypercraft](https://zaceno.github.io/hypercraft/) - advanceder tips    
+* [hypercraft](https://zaceno.github.io/hypercraft/) - advanceder tips     
+* [higher order f's & callbacks](https://github.com/elewa-academy/callbacks)   
