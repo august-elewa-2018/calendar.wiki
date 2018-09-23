@@ -7,7 +7,7 @@ backend:
     * [environmental variables](https://github.com/elewa-academy/environmental-variables)  
 * by hand JSON db -> mongo/ose  
 * async  
-    * [loupe](http://latentflip.com/loupe/?code=JC5vbignYnV0dG9uJywgJ2NsaWNrJywgZnVuY3Rpb24gb25DbGljaygpIHsKICAgIHNldFRpbWVvdXQoZnVuY3Rpb24gdGltZXIoKSB7CiAgICAgICAgY29uc29sZS5sb2coJ1lvdSBjbGlja2VkIHRoZSBidXR0b24hJyk7ICAgIAogICAgfSwgMjAwMCk7Cn0pOwoKY29uc29sZS5sb2coIkhpISIpOwoKc2V0VGltZW91dChmdW5jdGlvbiB0aW1lb3V0KCkgewogICAgY29uc29sZS5sb2coIkNsaWNrIHRoZSBidXR0b24hIik7Cn0sIDUwMDApOwoKY29uc29sZS5sb2coIldlbGNvbWUgdG8gbG91cGUuIik7!!!PGJ1dHRvbj5DbGljayBtZSE8L2J1dHRvbj4%3D)  
+    * [loupe](http://latentflip.com/loupe/?code=JC5vbignYnV0dG9uJywgJ2NsaWNrJywgZnVuY3Rpb24gb25DbGljaygpIHsKICAgIHNldFRpbWVvdXQoZnVuY3Rpb24gdGltZXIoKSB7CiAgICAgICAgY29uc29sZS5sb2coJ1lvdSBjbGlja2VkIHRoZSBidXR0b24hJyk7ICAgIAogICAgfSwgMjAwMCk7Cn0pOwoKY29uc29sZS5sb2coIkhpISIpOwoKc2V0VGltZW91dChmdW5jdGlvbiB0aW1lb3V0KCkgewogICAgY29uc29sZS5sb2coIkNsaWNrIHRoZSBidXR0b24hIik7Cn0sIDUwMDApOwoKY29uc29sZS5sb2coIldlbGNvbWUgdG8gbG91cGUuIik7!!!PGJ1dHRvbj5DbGljayBtZSE8L2J1dHRvbj4%3D) - about the browser, but it's the same in node  
     * [callbacks](https://github.com/elewa-academy/callbacks)  
     * Axios: [detached frontend](https://github.com/elewa-academy/detached-frontend)  
   
@@ -42,5 +42,40 @@ NPM Installing:
 * [Nodesource](https://nodesource.com/blog/an-absolute-beginners-guide-to-using-npm/)
 * [Impressivewebs](https://www.impressivewebs.com/npm-for-beginners-a-guide-for-front-end-developers/)
 * [Requiring Modules vs Files](https://medium.freecodecamp.org/requiring-modules-in-node-js-everything-you-need-to-know-e7fbd119be8)
-* [Node.js Built-in Modules](https://www.w3schools.com/nodejs/ref_modules.asp)
+* [Node.js Built-in Modules](https://www.w3schools.com/nodejs/ref_modules.asp)  
+ 
+
+Tools & Libraries:
+* [Postman](https://www.getpostman.com): A UI for your API's
+* [Express GitHub](https://github.com/elewa-academy/General-Resources/blob/master/backend-libraries/express.md)
+* [Express Docs](https://expressjs.com/en/4x/api.html)
+* [Nodemon](https://github.com/remy/nodemon)
+
+API's:
+* [RESTful Routing](https://github.com/elewa-academy/General-Resources/blob/master/application-design/restful-routes.md)
+* [Using NPM - video](https://www.youtube.com/watch?v=gKyRqFgJt6k)
+* [Using NPM - guide](https://www.sitepoint.com/beginners-guide-node-package-manager/)
+* [Request/Response Cycle](https://docs.google.com/presentation/d/1fEYdZilygtP25YkGvPY8YiPwu7JNtANowNUR0JlNZBw/edit#slide=id.g1f801b6943_0_169)
+* [Stateful vs Stateless](https://nordicapis.com/defining-stateful-vs-stateless-web-services/)
+* [RESTful & Stateless](https://docs.google.com/presentation/d/1Mhoj-SHEX-sMSqxlsigBGyEjjxTvAFHP1PHOP3M0N9o/edit#slide=id.g1f8026c0cf_0_35)
+
+Code to Study:
+* Start here
+  * More in the APIs repo, start with those
+  * [Node/Express Step by Step](https://github.com/GeorgeFourikis/Node-Express-Step-by-Step)
+  * [Intro Express](https://github.com/elewa-academy/General-Resources/tree/master/code-to-study/code-alongs/express/rien-introExpress)
+  * [RESTful Routes](https://github.com/elewa-academy/General-Resources/tree/master/code-to-study/code-alongs/express/restful-routes)
+* Then here
+  * [Express Calc Series - logic based app](https://github.com/elewa-academy/General-Resources/tree/master/code-to-study/progressive-refactors/express-calc-series)
+  * [Express Beaver Series - data based app](https://github.com/elewa-academy/General-Resources/tree/master/code-to-study/progressive-refactors/express-beaver-crud-series)
+   
+Services:
+* [Service Oriented Architecture - wikipedia](https://en.wikipedia.org/wiki/Service-oriented_architecture)
+* [Service Oriented Architecture - YouTube](https://www.youtube.com/watch?v=IIWVIa6QhkM)
+* [Micro-Services, not so simple](https://medium.com/@abinoda/how-teams-get-microservices-wrong-from-the-start-51777c99c059)
+* [General Resources](https://github.com/elewa-academy/General-Resources/blob/master/application-design/microservices.md)
+* [How to](https://techcrunch.com/2016/01/23/get-small-to-get-big-through-microservices/)
+* [Microservce vs Monolith](https://medium.freecodecamp.org/rest-in-peace-to-microservices-or-not-6d097b6c8279)
+* [Monlith First](https://adamdrake.com/posts/2017-05-20-enough-with-the-microservices.html) - Start with a good modular app, break it into services as needed
+* [Microservices - Please Don't](https://blog.rapid7.com/2016/09/15/microservices-please-dont/)
  
