@@ -1,7 +1,7 @@
 backend:  
 * app/component -> services
 * API's & Express   
-    * [Node in chrome debugger](https://www.youtube.com/watch?v=hfpkMyvSOp4)  
+    * Node in chrome debugger: [1](https://www.youtube.com/watch?v=hfpkMyvSOp4). [2](https://medium.com/the-node-js-collection/debugging-node-js-with-google-chrome-4965b5f910f4)    
     * [stateful calc](https://github.com/elewa-academy/stateful-calc-backend)  
     * [notes & calc](https://github.com/elewa-academy/notes-and-calc-api) - services, advanceder   
     * [environmental variables](https://github.com/elewa-academy/environmental-variables)  
