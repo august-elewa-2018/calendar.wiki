@@ -62,8 +62,7 @@ API's:
 Code to Study:
 * Start here
   * More in the APIs repo, start with those
-  * [Node/Express Step by Step](https://github.com/GeorgeFourikis/Node-Express-Step-by-Step)
-  * [Intro Express](https://github.com/elewa-academy/General-Resources/tree/master/code-to-study/code-alongs/express/rien-introExpress)
+  * [Node/Express Step by Step](https://github.com/GeorgeFourikis/Node-Express-Step-by-Step)  
   * [RESTful Routes](https://github.com/elewa-academy/General-Resources/tree/master/code-to-study/code-alongs/express/restful-routes)
 * Then here
   * [Express Calc Series - logic based app](https://github.com/elewa-academy/General-Resources/tree/master/code-to-study/progressive-refactors/express-calc-series)
