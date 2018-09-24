@@ -92,5 +92,5 @@ __jo**WOOOOW**__
     * is everything for this feature in one place?  
     * for a given module, what is private or public?  
     * how do i make something public or private?  
-    * to add x, what could i reuse that already exists?    
-
+    * to add x, what could i reuse that already exists?  
+* [bhnywl](https://www.bhnywl.com/blog/organising-large-react-and-redux-apps/)    
