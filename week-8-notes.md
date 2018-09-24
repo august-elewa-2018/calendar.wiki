@@ -77,4 +77,20 @@ Services:
 * [Microservce vs Monolith](https://medium.freecodecamp.org/rest-in-peace-to-microservices-or-not-6d097b6c8279)
 * [Monlith First](https://adamdrake.com/posts/2017-05-20-enough-with-the-microservices.html) - Start with a good modular app, break it into services as needed
 * [Microservices - Please Don't](https://blog.rapid7.com/2016/09/15/microservices-please-dont/)
- 
+  
+__jo**WOOOOW**__  
+* refactor your app into 4 different structures  
+    * the one from the tutorial  
+    * per view  
+    * per page  
+    * from jente    
+* being jente rosseel  
+    * is this code in two places?  
+    * will i want to reuse this?
+    * how do i reuse this?   
+    * where do i go to add/modify x?  
+    * is everything for this feature in one place?  
+    * for a given module, what is private or public?  
+    * how do i make something public or private?  
+    * to add x, what could i reuse that already exists?    
+
