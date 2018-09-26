@@ -23,7 +23,8 @@ __API's__
     * [httpie](https://httpie.org) - simple from command line  
     * [postman](https://www.getpostman.com) - a whole desktop app    
     * [detached frontend](https://github.com/elewa-academy/detached-frontend) - from browser console (must have cors)  
-* [Request/Response Cycle](https://docs.google.com/presentation/d/1fEYdZilygtP25YkGvPY8YiPwu7JNtANowNUR0JlNZBw/edit#slide=id.g1f801b6943_0_169)       
+* [Request/Response Cycle](https://docs.google.com/presentation/d/1fEYdZilygtP25YkGvPY8YiPwu7JNtANowNUR0JlNZBw/edit#slide=id.g1f801b6943_0_169)   
+* [rest medium article](https://medium.com/extend/what-is-rest-a-simple-explanation-for-beginners-part-1-introduction-b4a072f8740f)      
 * [RESTful & Stateless](https://docs.google.com/presentation/d/1Mhoj-SHEX-sMSqxlsigBGyEjjxTvAFHP1PHOP3M0N9o/edit#slide=id.g1f8026c0cf_0_35)  
 * [Stateful vs Stateless](https://nordicapis.com/defining-stateful-vs-stateless-web-services/)  
 * examples to study:  
