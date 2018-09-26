@@ -82,7 +82,6 @@ __async__:
 * [JavaScript.info - callbacks](https://javascript.info/callbacks)
 * [Error First Convention](http://fredkschott.com/post/2014/03/understanding-error-first-callbacks-in-node-js/)
 * [basic calc to study](https://github.com/elewa-academy/mvclh-sync-async) - use pythontutor  
-* [native putut implementation](https://github.com/elewa-academy/mvclh-calc-pytut)  
 * [You Don't Know JS](https://github.com/getify/You-Dont-Know-JS/blob/master/async%20%26%20performance/ch2.md)
 * [Google Drive Slides](https://docs.google.com/presentation/d/16O1__rTtownarL_6n70RhavYkPjvZJOCtfEqQOeDt18/edit#slide=id.g1185dd92cf_0_0)
 * Blocking & Non-Blocking:
