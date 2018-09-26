@@ -6,14 +6,16 @@ backend:
     * [notes & calc](https://github.com/elewa-academy/notes-and-calc-api) - services, advanceder   
     * [environmental variables](https://github.com/elewa-academy/environmental-variables)  
 * by hand JSON db -> mongo/ose  
-* async  
+
+__async__:  
     * [loupe](http://latentflip.com/loupe/?code=JC5vbignYnV0dG9uJywgJ2NsaWNrJywgZnVuY3Rpb24gb25DbGljaygpIHsKICAgIHNldFRpbWVvdXQoZnVuY3Rpb24gdGltZXIoKSB7CiAgICAgICAgY29uc29sZS5sb2coJ1lvdSBjbGlja2VkIHRoZSBidXR0b24hJyk7ICAgIAogICAgfSwgMjAwMCk7Cn0pOwoKY29uc29sZS5sb2coIkhpISIpOwoKc2V0VGltZW91dChmdW5jdGlvbiB0aW1lb3V0KCkgewogICAgY29uc29sZS5sb2coIkNsaWNrIHRoZSBidXR0b24hIik7Cn0sIDUwMDApOwoKY29uc29sZS5sb2coIldlbGNvbWUgdG8gbG91cGUuIik7!!!PGJ1dHRvbj5DbGljayBtZSE8L2J1dHRvbj4%3D) - about the browser, but it's the same in node  
     * [callbacks](https://github.com/elewa-academy/callbacks)  - use pythontutor 
     * Axios: [detached frontend](https://github.com/elewa-academy/detached-frontend)  
     * Async Programming: [Vidoes](https://www.youtube.com/playlist?list=PL4cUxeGkcC9jAhrjtZ9U93UMIhnCc44MH), [Markdown 1](https://github.com/elewa-academy/General-Resources/blob/master/javascript/async.md), [Markdown 2](https://github.com/elewa-academy/General-Resources/blob/master/javascript/async-callbacks.md)
     * [JavaScript.info - callbacks](https://javascript.info/callbacks)
     * [Error First Convention](http://fredkschott.com/post/2014/03/understanding-error-first-callbacks-in-node-js/)
-    * [basic calc to study](https://github.com/elewa-academy/mvclh-sync-async) - use pythontutor
+    * [basic calc to study](https://github.com/elewa-academy/mvclh-sync-async) - use pythontutor  
+    * [native putut implementation](https://github.com/elewa-academy/mvclh-calc-pytut)  
     * [You Don't Know JS](https://github.com/getify/You-Dont-Know-JS/blob/master/async%20%26%20performance/ch2.md)
     * [Google Drive Slides](https://docs.google.com/presentation/d/16O1__rTtownarL_6n70RhavYkPjvZJOCtfEqQOeDt18/edit#slide=id.g1185dd92cf_0_0)
 
