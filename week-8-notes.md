@@ -4,10 +4,10 @@
    
 
 
-
+Good Videos you may want to watch:
    
-📍[Good video on Middleware](https://www.youtube.com/watch?v=msw1D8oSw5M)
-📍[Good video on understanding REST](https://www.youtube.com/watch?v=LooL6_chvN4)
+* [Good video on Middleware](https://www.youtube.com/watch?v=msw1D8oSw5M)
+* [Good video on understanding REST](https://www.youtube.com/watch?v=LooL6_chvN4)  <--- especially recommend
 ----------------------------------------------------
 
 NPMing:
