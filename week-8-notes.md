@@ -6,7 +6,8 @@
 
 
    
-📍*[Good video on Middleware](https://www.youtube.com/watch?v=msw1D8oSw5M)
+📍[Good video on Middleware](https://www.youtube.com/watch?v=msw1D8oSw5M)
+📍[Good video on understanding REST](https://www.youtube.com/watch?v=LooL6_chvN4)
 ----------------------------------------------------
 
 NPMing:
