@@ -92,6 +92,24 @@ __async__:
     * [Non-Blocking I/O 2](http://sebastianmetzger.com/handle-asynchronous-non-blocking-io-in-javascript/)
     * [How to know the difference?](https://softwareengineering.stackexchange.com/questions/202047/what-determines-which-javascript-functions-are-blocking-vs-non-blocking)
 
+```js
+// synch
+[1, 2, 3, 4].forEach(function(i) {
+    console.log(i);
+})
+
+// asynch
+function asynchForEach(arr, cb) {
+    arr.forEach(function() {
+        setTimeout(cb, 0);
+    });
+};
+
+asynchForEach([1, 2, 3, 4], function(i) {
+    console.log(i);
+})
+```
+
 
 __fullstack__ - for in a little bit  
 * [crud fullstack](https://github.com/elewa-academy/crud-fullstack)  
