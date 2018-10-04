@@ -33,7 +33,8 @@ __API's__
     * [data-focused api](https://github.com/elewa-academy/data-focused-api)  
 * [Express Docs](https://expressjs.com/en/4x/api.html)
 * [Nodemon](https://github.com/remy/nodemon)
-* [API-html](https://www.taniarascia.com/how-to-connect-to-an-api-with-javascript/)
+* [API-html](https://www.taniarascia.com/how-to-connect-to-an-api-with-javascript/)  
+  
 __Simple Expresses__  
 * Node in chrome debugger: [1](https://www.youtube.com/watch?v=hfpkMyvSOp4). [2](https://medium.com/the-node-js-collection/debugging-node-js-with-google-chrome-4965b5f910f4)    
 * [CRUD API buildup](https://github.com/elewa-academy/crud-api-buildup) - RESTful  
