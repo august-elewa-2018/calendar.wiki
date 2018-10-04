@@ -9,5 +9,9 @@ Prachi Projects:
 * RESTful API in steps:  
     * build one all in a single file  
     * refactor it into MCL + H/V written in express  
+        * 
     * refactor it into a service using a router  
+        * [example to practice on](https://github.com/elewa-academy/refactor-to-api) - app/component -> service
+        * [example to study](https://github.com/elewa-academy/services-logic-data)  
+        * [router.js example](https://github.com/elewa-academy/express-router)  
   
