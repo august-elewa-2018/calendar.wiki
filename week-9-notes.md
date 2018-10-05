@@ -15,6 +15,9 @@ Prachi Projects:
         * [example to study](https://github.com/elewa-academy/services-logic-data)  
         * [router.js example](https://github.com/elewa-academy/express-router)  
   
+for devendra:  
+* [map, reduce, ...](https://gist.github.com/Atlas7/7d702913b4697d3f1369e987745a375d)    
+    
 react virtual dom:  
 * [kung fu](http://reactkungfu.com/2015/10/the-difference-between-virtual-dom-and-dom/)  
 * [codedamn](https://www.youtube.com/watch?v=RquK3TImY9U)  
