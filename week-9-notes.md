@@ -15,3 +15,12 @@ Prachi Projects:
         * [example to study](https://github.com/elewa-academy/services-logic-data)  
         * [router.js example](https://github.com/elewa-academy/express-router)  
   
+react virtual dom:  
+* [kung fu](http://reactkungfu.com/2015/10/the-difference-between-virtual-dom-and-dom/)  
+* [codedamn](https://www.youtube.com/watch?v=RquK3TImY9U)  
+* [fullstack](https://www.youtube.com/watch?v=d7pyEDqBDeE)  
+* [general assembly](https://www.youtube.com/watch?v=cSVKvWnAj0c)  
+* [gethyl](https://medium.com/@gethylgeorge/how-virtual-dom-and-diffing-works-in-react-6fc805f9f84e)  
+* [codeacademy](https://www.codecademy.com/articles/react-virtual-dom)  
+
+  
