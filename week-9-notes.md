@@ -21,7 +21,7 @@ for devendra:
     * [prototypical inheritance](https://github.com/elewa-academy/prototypical-inheritance)     
     * OOP: [no inheritance](https://github.com/elewa-academy/programming-paradigms/blob/master/oop-object-literals.md), [factories](https://github.com/elewa-academy/programming-paradigms/blob/master/oop-factories.md), [classical](https://github.com/elewa-academy/programming-paradigms/blob/master/oop-classical.md)  
     * [inheritance design patterns](https://github.com/elewa-academy/inheritance-design-patterns)  
-    * [constructors are confusing](https://stackoverflow.com/questions/2800964/benefits-of-prototypal-inheritance-over-classical)   
+    * [very nice stackoverflow on prototypes](https://stackoverflow.com/questions/2800964/benefits-of-prototypal-inheritance-over-classical)   
     * [awesome constructor diagram](https://stackoverflow.com/questions/29155986/javascript-diagram-to-explain-inheritance-proto-and-prototype)  
 ```js
 function constr(_a) {
