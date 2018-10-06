@@ -21,6 +21,32 @@ for devendra:
     * [prototypical inheritance](https://github.com/elewa-academy/prototypical-inheritance)     
     * OOP: [no inheritance](https://github.com/elewa-academy/programming-paradigms/blob/master/oop-object-literals.md), [factories](https://github.com/elewa-academy/programming-paradigms/blob/master/oop-factories.md), [classical](https://github.com/elewa-academy/programming-paradigms/blob/master/oop-classical.md)  
     * [inheritance design patterns](https://github.com/elewa-academy/inheritance-design-patterns)  
+```js
+function constr(c) {
+  this.c = c;
+};
+constr.prototype.b = function() {
+  return this.a;
+};
+
+let insmeth = constr('c');
+
+let read_c;
+{ // = insmeth.b();
+  let inheritance = {
+    b: constr.prototype.b
+  };
+  let context = {
+    c: insmeth.c;
+  }
+  let ret_val;
+  con_prot_b_frame: {
+    ret_val = context.a;
+    break insmeth_b_frame;
+  };
+  read_c = ret_val;
+};
+```
     
 react virtual dom:  
 * [kung fu](http://reactkungfu.com/2015/10/the-difference-between-virtual-dom-and-dom/)  
