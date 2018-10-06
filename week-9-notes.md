@@ -16,7 +16,11 @@ Prachi Projects:
         * [router.js example](https://github.com/elewa-academy/express-router)  
   
 for devendra:  
-* [map, reduce, ...](https://gist.github.com/Atlas7/7d702913b4697d3f1369e987745a375d)    
+* [map, reduce, ...](https://gist.github.com/Atlas7/7d702913b4697d3f1369e987745a375d) 
+* classes and the like  
+    * [prototypical inheritance](https://github.com/elewa-academy/prototypical-inheritance)     
+    * OOP: [no inheritance](https://github.com/elewa-academy/programming-paradigms/blob/master/oop-object-literals.md), [factories](https://github.com/elewa-academy/programming-paradigms/blob/master/oop-factories.md), [classical](https://github.com/elewa-academy/programming-paradigms/blob/master/oop-classical.md)  
+    * [inheritance design patterns](https://github.com/elewa-academy/inheritance-design-patterns)  
     
 react virtual dom:  
 * [kung fu](http://reactkungfu.com/2015/10/the-difference-between-virtual-dom-and-dom/)  
