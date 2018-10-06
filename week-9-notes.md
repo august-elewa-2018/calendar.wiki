@@ -32,7 +32,7 @@ constr.prototype.b = function() {
 let instance = constr('a');
 
 let read_c;
-{ // = insmeth.b();
+{ // = instance.b();
   let inheritance = {
     b: constr.prototype.b
   };
