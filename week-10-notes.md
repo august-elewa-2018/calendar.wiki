@@ -6,8 +6,8 @@ Review funday:
     * [emptying arrays](https://goo.gl/atuoL8)  
     * [iife & delete](https://goo.gl/sjg9sp)  
     * [object.create](https://goo.gl/ozfr18)  
-    * [deleting and inheritance])(https://goo.gl/LSV8if)  
-    * [named functions & scope](https://goo.gl/wrkMRr)  
+    * [deleting and inheritance](https://goo.gl/LSV8if)  
+    * [named functions & scope](https://goo.gl/DN9dYZ)  
   
   
 from evan  
